@@ -1,0 +1,35 @@
+test_all_secrets_are_optional (test_content.TestAlmanacContent.test_all_secrets_are_optional) ... ok
+test_alternative_path_allows_failure_forward (test_content.TestAlmanacContent.test_alternative_path_allows_failure_forward) ... ok
+test_ambient_seed_is_repeatable (test_content.TestAlmanacContent.test_ambient_seed_is_repeatable) ... ok
+test_bad_units_fail_to_pass (test_content.TestAlmanacContent.test_bad_units_fail_to_pass) ... ok
+test_full_campaign_all_thirty_six_contracts (test_content.TestAlmanacContent.test_full_campaign_all_thirty_six_contracts) ... ok
+test_invalid_save_schema_and_forged_quest_fail (test_content.TestAlmanacContent.test_invalid_save_schema_and_forged_quest_fail) ... ok
+test_malformed_event_payload_is_rejected_not_crash (test_content.TestAlmanacContent.test_malformed_event_payload_is_rejected_not_crash) ... ok
+test_minimum_hypothesis_length (test_content.TestAlmanacContent.test_minimum_hypothesis_length) ... ok
+test_must_observe_before_test (test_content.TestAlmanacContent.test_must_observe_before_test) ... ok
+test_no_cross_region_skip (test_content.TestAlmanacContent.test_no_cross_region_skip) ... ok
+test_npc_ids_and_prerequisite_graph (test_content.TestAlmanacContent.test_npc_ids_and_prerequisite_graph) ... ok
+test_optional_honors_and_maker_games_are_not_competition_required (test_content.TestAlmanacContent.test_optional_honors_and_maker_games_are_not_competition_required) ... ok
+test_quest_completed_once_and_reward_idempotent (test_content.TestAlmanacContent.test_quest_completed_once_and_reward_idempotent) ... ok
+test_stages_saved_restored_without_duplicate_reputation (test_content.TestAlmanacContent.test_stages_saved_restored_without_duplicate_reputation) ... ok
+test_tampered_completion_without_receipts_rejected (test_content.TestAlmanacContent.test_tampered_completion_without_receipts_rejected) ... ok
+test_untrusted_reward_in_snapshot_is_recomputed (test_content.TestAlmanacContent.test_untrusted_reward_in_snapshot_is_recomputed) ... ok
+test_valid_catalog_and_counts (test_content.TestAlmanacContent.test_valid_catalog_and_counts) ... ok
+test_apply_writes_only_new_expansion_and_blocks_second_install (test_install_candidate.InstallTests.test_apply_writes_only_new_expansion_and_blocks_second_install) ... ok
+test_refuses_overwrite (test_install_candidate.InstallTests.test_refuses_overwrite) ... ok
+test_valid_repo_dry_plan_no_write (test_install_candidate.InstallTests.test_valid_repo_dry_plan_no_write) ... ok
+test_wrong_repo_is_rejected (test_install_candidate.InstallTests.test_wrong_repo_is_rejected) ... ok
+test_all_thirty_six_quests_have_two_win_paths (test_playable_expansion.PlayableExpansionTests.test_all_thirty_six_quests_have_two_win_paths) ... ok
+test_full_campaign_with_actual_game_model_measurements (test_playable_expansion.PlayableExpansionTests.test_full_campaign_with_actual_game_model_measurements) ... ok
+test_godot_scene_is_isolated_from_genesis_saves (test_playable_expansion.PlayableExpansionTests.test_godot_scene_is_isolated_from_genesis_saves) ... ok
+test_incompatible_equipment_fails_all_missions (test_playable_expansion.PlayableExpansionTests.test_incompatible_equipment_fails_all_missions) ... ok
+test_inputs_reject_nan_infinity_duplicate_parts (test_playable_expansion.PlayableExpansionTests.test_inputs_reject_nan_infinity_duplicate_parts) ... ok
+test_original_wav_sound_is_safe_pcm_mono (test_playable_expansion.PlayableExpansionTests.test_original_wav_sound_is_safe_pcm_mono) ... ok
+test_wrong_setting_fails_even_for_correct_parts (test_playable_expansion.PlayableExpansionTests.test_wrong_setting_fails_even_for_correct_parts) ... ok
+test_creates_complete_godot_project (test_standalone_demo.DemoTests.test_creates_complete_godot_project) ... ok
+test_no_engine_must_never_claim_pass (test_standalone_demo.DemoTests.test_no_engine_must_never_claim_pass) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 2.384s
+
+OK

@@ -1,0 +1,108 @@
+{
+  "schema": "wonderforge.expansion.regions.v1",
+  "status": "CONTENT_SPEC_ONLY_NOT_RUNTIME_CONNECTED",
+  "regions": [
+    {
+      "name": "Founders Valley",
+      "chapter_title": "The First Wrong Prediction",
+      "mystery_hook": "map page: the north-western valley bell reads next week instead of today",
+      "art_direction": "teal copper and soft limestone",
+      "signature_mechanics": "bridges, rovers, waterwheels",
+      "chapter_resolution_world_state": "courtyard bells begin to sound on the same hour",
+      "quest_ids": [
+        "almanac.quest.001",
+        "almanac.quest.002",
+        "almanac.quest.003",
+        "almanac.quest.004",
+        "almanac.quest.005",
+        "almanac.quest.006"
+      ],
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "name": "Sky Citadels",
+      "chapter_title": "Above the Measurement Line",
+      "mystery_hook": "a navigation vane points toward an impossible fifth wind",
+      "art_direction": "ivory stone, storm-blue cloth and amber glass",
+      "signature_mechanics": "counterweights, gliders, wind vanes",
+      "chapter_resolution_world_state": "night sky routes become accurate and safe",
+      "quest_ids": [
+        "almanac.quest.007",
+        "almanac.quest.008",
+        "almanac.quest.009",
+        "almanac.quest.010",
+        "almanac.quest.011",
+        "almanac.quest.012"
+      ],
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "name": "Copperwild",
+      "chapter_title": "The Clockwork Misunderstanding",
+      "mystery_hook": "every machine disagrees on what happened on Tuesday",
+      "art_direction": "dark brass, wet red iron and warm windows",
+      "signature_mechanics": "gears, conveyors, sound alarms",
+      "chapter_resolution_world_state": "workers synchronize shifts and deliveries",
+      "quest_ids": [
+        "almanac.quest.013",
+        "almanac.quest.014",
+        "almanac.quest.015",
+        "almanac.quest.016",
+        "almanac.quest.017",
+        "almanac.quest.018"
+      ],
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "name": "Crystal Deep",
+      "chapter_title": "Where Echoes Keep Records",
+      "mystery_hook": "echoes reveal a forgotten instrument calibration chamber",
+      "art_direction": "basalt, cold mineral water and glancing gold",
+      "signature_mechanics": "echo rigs, rail carts, level gauges",
+      "chapter_resolution_world_state": "the cave gets safe lamps and honest maps",
+      "quest_ids": [
+        "almanac.quest.019",
+        "almanac.quest.020",
+        "almanac.quest.021",
+        "almanac.quest.022",
+        "almanac.quest.023",
+        "almanac.quest.024"
+      ],
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "name": "Verdant Circuit",
+      "chapter_title": "The Garden of Maybe",
+      "mystery_hook": "nature reveals that a single sensor cannot tell the whole story",
+      "art_direction": "rich greens, ceramic ivory and low-voltage copper",
+      "signature_mechanics": "sensor feedback, irrigation and robotic ecology",
+      "chapter_resolution_world_state": "a fair-water system revives both sides of the grove",
+      "quest_ids": [
+        "almanac.quest.025",
+        "almanac.quest.026",
+        "almanac.quest.027",
+        "almanac.quest.028",
+        "almanac.quest.029",
+        "almanac.quest.030"
+      ],
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "name": "Ember Frontier",
+      "chapter_title": "Forecast, Not Fate",
+      "mystery_hook": "the Almanac machine is repaired but its certainty is questioned",
+      "art_direction": "russet canyon, sunlit sandstone and indigo shelter",
+      "signature_mechanics": "traction, warning networks and redundant instruments",
+      "chapter_resolution_world_state": "the final public forecast displays calibrated ranges",
+      "quest_ids": [
+        "almanac.quest.031",
+        "almanac.quest.032",
+        "almanac.quest.033",
+        "almanac.quest.034",
+        "almanac.quest.035",
+        "almanac.quest.036"
+      ],
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    }
+  ]
+}

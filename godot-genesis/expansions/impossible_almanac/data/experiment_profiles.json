@@ -1,0 +1,764 @@
+{
+  "schema": "wonderforge.expansion.experiment-profiles.v1",
+  "status": "PLAYABLE_SIMPLIFIED_GAME_MODEL",
+  "model_version": 1,
+  "model_disclaimer": "NOT a physics-engine test; actual joints, aerodynamics, forces, acoustics, and real engineering remain independent production goals.",
+  "profiles": [
+    {
+      "quest_id": "almanac.quest.001",
+      "metric": "midspan_deflection_m",
+      "unit": "m",
+      "comparison": "lte",
+      "target": 0.4,
+      "control_label": "brace angle",
+      "optimal_setting": 37,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.01",
+        "almanac.part.13"
+      ],
+      "alternative_kit": [
+        "almanac.part.05",
+        "almanac.part.01"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune brace angle near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.002",
+      "metric": "mill_output_kw_model",
+      "unit": "sim-kW",
+      "comparison": "gte",
+      "target": 2.5,
+      "control_label": "blade pitch",
+      "optimal_setting": 54,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.07",
+        "almanac.part.08"
+      ],
+      "alternative_kit": [
+        "almanac.part.06",
+        "almanac.part.07"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune blade pitch near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.003",
+      "metric": "cargo_shock_index",
+      "unit": "game-shock",
+      "comparison": "lte",
+      "target": 18.0,
+      "control_label": "cargo suspension",
+      "optimal_setting": 71,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.14",
+        "almanac.part.13"
+      ],
+      "alternative_kit": [
+        "almanac.part.14",
+        "almanac.part.20"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune cargo suspension near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.004",
+      "metric": "wayfinding_visibility_score",
+      "unit": "game-score",
+      "comparison": "gte",
+      "target": 70.0,
+      "control_label": "mirror yaw",
+      "optimal_setting": 27,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.22",
+        "almanac.part.21"
+      ],
+      "alternative_kit": [
+        "almanac.part.02",
+        "almanac.part.22"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune mirror yaw near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.005",
+      "metric": "sorting_accuracy_pct",
+      "unit": "percent",
+      "comparison": "gte",
+      "target": 90.0,
+      "control_label": "sort threshold",
+      "optimal_setting": 44,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.23",
+        "almanac.part.10"
+      ],
+      "alternative_kit": [
+        "almanac.part.23",
+        "almanac.part.11"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune sort threshold near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.006",
+      "metric": "puddle_depth_cm",
+      "unit": "cm",
+      "comparison": "lte",
+      "target": 3.0,
+      "control_label": "drain valve",
+      "optimal_setting": 61,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.15",
+        "almanac.part.16"
+      ],
+      "alternative_kit": [
+        "almanac.part.09",
+        "almanac.part.16"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune drain valve near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.007",
+      "metric": "lift_imbalance_pct",
+      "unit": "percent",
+      "comparison": "lte",
+      "target": 8.0,
+      "control_label": "counterweight arm",
+      "optimal_setting": 78,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.05",
+        "almanac.part.06"
+      ],
+      "alternative_kit": [
+        "almanac.part.05",
+        "almanac.part.12"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune counterweight arm near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.008",
+      "metric": "wind_vector_error_deg",
+      "unit": "degrees",
+      "comparison": "lte",
+      "target": 12.0,
+      "control_label": "sampling interval",
+      "optimal_setting": 34,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.07",
+        "almanac.part.08"
+      ],
+      "alternative_kit": [
+        "almanac.part.07",
+        "almanac.part.11"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune sampling interval near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.009",
+      "metric": "bearing_error_deg",
+      "unit": "degrees",
+      "comparison": "lte",
+      "target": 4.0,
+      "control_label": "survey baseline",
+      "optimal_setting": 51,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.02",
+        "almanac.part.01"
+      ],
+      "alternative_kit": [
+        "almanac.part.22",
+        "almanac.part.02"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune survey baseline near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.010",
+      "metric": "platform_swing_deg",
+      "unit": "degrees",
+      "comparison": "lte",
+      "target": 7.0,
+      "control_label": "damping setting",
+      "optimal_setting": 68,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.13",
+        "almanac.part.05"
+      ],
+      "alternative_kit": [
+        "almanac.part.13",
+        "almanac.part.12"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune damping setting near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.011",
+      "metric": "drift_prediction_error_m",
+      "unit": "m",
+      "comparison": "lte",
+      "target": 25.0,
+      "control_label": "wind sample period",
+      "optimal_setting": 24,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.08",
+        "almanac.part.20"
+      ],
+      "alternative_kit": [
+        "almanac.part.07",
+        "almanac.part.08"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune wind sample period near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.012",
+      "metric": "tether_peak_force_model",
+      "unit": "game-N",
+      "comparison": "lte",
+      "target": 180.0,
+      "control_label": "tether damping",
+      "optimal_setting": 41,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.20",
+        "almanac.part.06"
+      ],
+      "alternative_kit": [
+        "almanac.part.09",
+        "almanac.part.20"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune tether damping near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.013",
+      "metric": "time_drift_s_per_hour",
+      "unit": "s/hour",
+      "comparison": "lte",
+      "target": 8.0,
+      "control_label": "synchronization pulse",
+      "optimal_setting": 58,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.11",
+        "almanac.part.10"
+      ],
+      "alternative_kit": [
+        "almanac.part.02",
+        "almanac.part.11"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune synchronization pulse near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.014",
+      "metric": "waste_heat_recovered_pct",
+      "unit": "percent",
+      "comparison": "gte",
+      "target": 30.0,
+      "control_label": "heat exchanger interval",
+      "optimal_setting": 75,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.09",
+        "almanac.part.16"
+      ],
+      "alternative_kit": [
+        "almanac.part.15",
+        "almanac.part.09"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune heat exchanger interval near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.015",
+      "metric": "package_miss_rate_pct",
+      "unit": "percent",
+      "comparison": "lte",
+      "target": 5.0,
+      "control_label": "sensor debounce",
+      "optimal_setting": 31,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.10",
+        "almanac.part.23"
+      ],
+      "alternative_kit": [
+        "almanac.part.11",
+        "almanac.part.23"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune sensor debounce near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.016",
+      "metric": "warning_coverage_pct",
+      "unit": "percent",
+      "comparison": "gte",
+      "target": 95.0,
+      "control_label": "alarm spacing",
+      "optimal_setting": 48,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.21",
+        "almanac.part.11"
+      ],
+      "alternative_kit": [
+        "almanac.part.21",
+        "almanac.part.12"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune alarm spacing near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.017",
+      "metric": "label_readability_pct",
+      "unit": "percent",
+      "comparison": "gte",
+      "target": 95.0,
+      "control_label": "light scatter angle",
+      "optimal_setting": 65,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.21",
+        "almanac.part.22"
+      ],
+      "alternative_kit": [
+        "almanac.part.21",
+        "almanac.part.02"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune light scatter angle near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.018",
+      "metric": "recovered_part_pct",
+      "unit": "percent",
+      "comparison": "gte",
+      "target": 85.0,
+      "control_label": "sorting gate",
+      "optimal_setting": 21,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.23",
+        "almanac.part.01"
+      ],
+      "alternative_kit": [
+        "almanac.part.10",
+        "almanac.part.23"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune sorting gate near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.019",
+      "metric": "echo_location_error_m",
+      "unit": "m",
+      "comparison": "lte",
+      "target": 2.5,
+      "control_label": "echo pulse interval",
+      "optimal_setting": 38,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.04",
+        "almanac.part.03"
+      ],
+      "alternative_kit": [
+        "almanac.part.04",
+        "almanac.part.01"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune echo pulse interval near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.020",
+      "metric": "grade_climb_percent",
+      "unit": "percent",
+      "comparison": "gte",
+      "target": 10.0,
+      "control_label": "gear selection",
+      "optimal_setting": 55,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.19",
+        "almanac.part.06"
+      ],
+      "alternative_kit": [
+        "almanac.part.19",
+        "almanac.part.20"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune gear selection near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.021",
+      "metric": "water_level_error_cm",
+      "unit": "cm",
+      "comparison": "lte",
+      "target": 4.0,
+      "control_label": "float sampling",
+      "optimal_setting": 72,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.16",
+        "almanac.part.09"
+      ],
+      "alternative_kit": [
+        "almanac.part.11",
+        "almanac.part.16"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune float sampling near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.022",
+      "metric": "reflection_path_error_deg",
+      "unit": "degrees",
+      "comparison": "lte",
+      "target": 6.0,
+      "control_label": "reflector angle",
+      "optimal_setting": 28,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.22",
+        "almanac.part.02"
+      ],
+      "alternative_kit": [
+        "almanac.part.03",
+        "almanac.part.22"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune reflector angle near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.023",
+      "metric": "false_count_pct",
+      "unit": "percent",
+      "comparison": "lte",
+      "target": 4.0,
+      "control_label": "drip debounce",
+      "optimal_setting": 45,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.10",
+        "almanac.part.16"
+      ],
+      "alternative_kit": [
+        "almanac.part.11",
+        "almanac.part.10"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune drip debounce near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.024",
+      "metric": "pitch_match_error_hz",
+      "unit": "Hz",
+      "comparison": "lte",
+      "target": 8.0,
+      "control_label": "echo resonator position",
+      "optimal_setting": 62,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.04",
+        "almanac.part.03"
+      ],
+      "alternative_kit": [
+        "almanac.part.04",
+        "almanac.part.02"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune echo resonator position near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.025",
+      "metric": "shutter_error_rate_pct",
+      "unit": "percent",
+      "comparison": "lte",
+      "target": 8.0,
+      "control_label": "shutter hysteresis",
+      "optimal_setting": 79,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.09",
+        "almanac.part.16"
+      ],
+      "alternative_kit": [
+        "almanac.part.09",
+        "almanac.part.11"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune shutter hysteresis near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.026",
+      "metric": "pollination_route_accuracy_pct",
+      "unit": "percent",
+      "comparison": "gte",
+      "target": 92.0,
+      "control_label": "marker separation",
+      "optimal_setting": 35,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.18",
+        "almanac.part.08"
+      ],
+      "alternative_kit": [
+        "almanac.part.18",
+        "almanac.part.02"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune marker separation near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.027",
+      "metric": "water_distribution_variance_pct",
+      "unit": "percent",
+      "comparison": "lte",
+      "target": 12.0,
+      "control_label": "flow divider position",
+      "optimal_setting": 52,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.15",
+        "almanac.part.16"
+      ],
+      "alternative_kit": [
+        "almanac.part.09",
+        "almanac.part.15"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune flow divider position near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.028",
+      "metric": "pattern_classification_pct",
+      "unit": "percent",
+      "comparison": "gte",
+      "target": 88.0,
+      "control_label": "sampling bias",
+      "optimal_setting": 69,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.11",
+        "almanac.part.18"
+      ],
+      "alternative_kit": [
+        "almanac.part.01",
+        "almanac.part.18"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune sampling bias near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.029",
+      "metric": "false_trigger_pct",
+      "unit": "percent",
+      "comparison": "lte",
+      "target": 6.0,
+      "control_label": "trigger cooldown",
+      "optimal_setting": 25,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.10",
+        "almanac.part.11"
+      ],
+      "alternative_kit": [
+        "almanac.part.09",
+        "almanac.part.10"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune trigger cooldown near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.030",
+      "metric": "marker_arrival_error_s",
+      "unit": "s",
+      "comparison": "lte",
+      "target": 12.0,
+      "control_label": "arrival window",
+      "optimal_setting": 42,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.16",
+        "almanac.part.15"
+      ],
+      "alternative_kit": [
+        "almanac.part.18",
+        "almanac.part.15"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune arrival window near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.031",
+      "metric": "incline_completion_pct",
+      "unit": "percent",
+      "comparison": "gte",
+      "target": 100.0,
+      "control_label": "low gear traction",
+      "optimal_setting": 59,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.19",
+        "almanac.part.20"
+      ],
+      "alternative_kit": [
+        "almanac.part.19",
+        "almanac.part.06"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune low gear traction near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.032",
+      "metric": "storm_warning_lead_s",
+      "unit": "s",
+      "comparison": "gte",
+      "target": 30.0,
+      "control_label": "warning interval",
+      "optimal_setting": 76,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.08",
+        "almanac.part.21"
+      ],
+      "alternative_kit": [
+        "almanac.part.07",
+        "almanac.part.21"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune warning interval near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.033",
+      "metric": "cargo_delivered_kg",
+      "unit": "kg",
+      "comparison": "gte",
+      "target": 40.0,
+      "control_label": "load position",
+      "optimal_setting": 32,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.14",
+        "almanac.part.19"
+      ],
+      "alternative_kit": [
+        "almanac.part.19",
+        "almanac.part.13"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune load position near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.034",
+      "metric": "forecast_calibration_error_pct",
+      "unit": "percent",
+      "comparison": "lte",
+      "target": 10.0,
+      "control_label": "forecast sampling",
+      "optimal_setting": 49,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.11",
+        "almanac.part.08"
+      ],
+      "alternative_kit": [
+        "almanac.part.11",
+        "almanac.part.02"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune forecast sampling near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.035",
+      "metric": "shade_window_error_min",
+      "unit": "min",
+      "comparison": "lte",
+      "target": 15.0,
+      "control_label": "shade sail angle",
+      "optimal_setting": 66,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.17",
+        "almanac.part.07"
+      ],
+      "alternative_kit": [
+        "almanac.part.17",
+        "almanac.part.08"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune shade sail angle near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    },
+    {
+      "quest_id": "almanac.quest.036",
+      "metric": "smooth_run_score",
+      "unit": "game-score",
+      "comparison": "gte",
+      "target": 85.0,
+      "control_label": "speed governor",
+      "optimal_setting": 22,
+      "acceptable_deviation": 24,
+      "primary_kit": [
+        "almanac.part.24",
+        "almanac.part.13"
+      ],
+      "alternative_kit": [
+        "almanac.part.24",
+        "almanac.part.20"
+      ],
+      "measurement_note": "Simplified, target-normalized deterministic game model; NOT structural or scientific certification.",
+      "experiment_instruction": "Select either kit, tune speed governor near the marked calibration range, then run a controlled test. Change one variable and compare.",
+      "success_rule": "Both selected kit parts must match one of the approved engineering solution families, and the parameter must be close enough to the documented calibration window."
+    }
+  ]
+}

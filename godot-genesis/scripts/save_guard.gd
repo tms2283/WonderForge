@@ -8,6 +8,7 @@ const ASSEMBLY_SCHEMA := "wonderforge.genesis.assembly.v1"
 const MAX_BYTES := 512 * 1024
 const MAX_PARTS := 300
 const BLUEPRINT := preload("res://scripts/rover_blueprint.gd")
+const MACHINE_GRAPH := preload("res://scripts/machine_graph.gd")
 
 static func _bounded_number(n: Variant, limit: float) -> bool:
 	return (n is int or n is float) and is_finite(float(n)) and absf(float(n)) <= limit
@@ -43,12 +44,15 @@ static func valid_payload(value: Variant) -> bool:
 	for part in parts:
 		if not (part is Dictionary): return false
 		var kind: Variant = part.get("kind", null)
-		if not _bounded_number(kind, 5.0) or float(kind) != floorf(float(kind)): return false
+		if not _bounded_number(kind, 5.0) or float(kind) < 0.0 or float(kind) != floorf(float(kind)): return false
 		var xyz: Variant = part.get("p", null)
 		if not (xyz is Array) or xyz.size() != 3: return false
 		for n in xyz:
 			if not _bounded_number(n, 3000.0): return false
 		if not _bounded_number(part.get("rot", null), 7.0): return false
+	if value.has("machine_graph"):
+		if not MACHINE_GRAPH.valid_serialized(value["machine_graph"]):
+			return false
 	return JSON.stringify(value).to_utf8_buffer().size() <= MAX_BYTES
 
 static func _read_one(path: String) -> Dictionary:

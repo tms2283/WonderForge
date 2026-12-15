@@ -1,0 +1,55 @@
+{
+  "schema": "wonderforge.expansion.manifest.v1",
+  "generated_files": [
+    {
+      "file": "data/ambient_encounters.json",
+      "sha256": "c0a6bb0332fba78f44e32bc0533725465213eb21a45f73617af58580b27e0763",
+      "size_bytes": 18088
+    },
+    {
+      "file": "data/experiment_profiles.json",
+      "sha256": "4668e30ffda19ecf9dc638528e2969ffc6297b596420f3ba384b2875c1979417",
+      "size_bytes": 33885
+    },
+    {
+      "file": "data/honors.json",
+      "sha256": "0d2e8be6d89b26bd1f85b9c16c87c33d1da4ae23c9c91e43f045306a6e468339",
+      "size_bytes": 7730
+    },
+    {
+      "file": "data/npcs.json",
+      "sha256": "ca0290e381339f21496d67ed26c8af3ca65f59798cc57059e4c8c95b290e0bee",
+      "size_bytes": 10750
+    },
+    {
+      "file": "data/parts.json",
+      "sha256": "ddfa6a68009e19e6a28dc3725954f2e86a74c9b5fb312361b78b09231cb45140",
+      "size_bytes": 29826
+    },
+    {
+      "file": "data/quests.json",
+      "sha256": "25102da48283ce868ee2514fb45f173f4d944433bccbe9aef1f128126c4a9d2b",
+      "size_bytes": 133477
+    },
+    {
+      "file": "data/regions.json",
+      "sha256": "1704613a9896edbcfaed03d234f79fd0a0191e740e2887fe579287c77e4bdb17",
+      "size_bytes": 4220
+    },
+    {
+      "file": "data/replay_challenges.json",
+      "sha256": "b382a6b229caac57bad7344a66cdf356a48ad62965cae3bceba9f2c7b6f5d601",
+      "size_bytes": 9265
+    },
+    {
+      "file": "data/secrets.json",
+      "sha256": "b57f88491436bf0395e7920c048ed082455851ecd8689860281f70e307c22eea",
+      "size_bytes": 19815
+    },
+    {
+      "file": "data/system_features.json",
+      "sha256": "2feb78b5bed017a3f7af3a3caa5a80c8f18d734529b49915c9df53cfb0ab84f4",
+      "size_bytes": 7566
+    }
+  ]
+}

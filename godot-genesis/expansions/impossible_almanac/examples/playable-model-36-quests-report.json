@@ -1,0 +1,438 @@
+{
+  "tested": 36,
+  "all_pass": true,
+  "result": {
+    "almanac.quest.001": [
+      {
+        "kit": "primary_kit",
+        "score": 0.28,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 0.28,
+        "passed": true
+      }
+    ],
+    "almanac.quest.002": [
+      {
+        "kit": "primary_kit",
+        "score": 3.571,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 3.571,
+        "passed": true
+      }
+    ],
+    "almanac.quest.003": [
+      {
+        "kit": "primary_kit",
+        "score": 12.6,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 12.6,
+        "passed": true
+      }
+    ],
+    "almanac.quest.004": [
+      {
+        "kit": "primary_kit",
+        "score": 100.0,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 100.0,
+        "passed": true
+      }
+    ],
+    "almanac.quest.005": [
+      {
+        "kit": "primary_kit",
+        "score": 128.571,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 128.571,
+        "passed": true
+      }
+    ],
+    "almanac.quest.006": [
+      {
+        "kit": "primary_kit",
+        "score": 2.1,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 2.1,
+        "passed": true
+      }
+    ],
+    "almanac.quest.007": [
+      {
+        "kit": "primary_kit",
+        "score": 5.6,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 5.6,
+        "passed": true
+      }
+    ],
+    "almanac.quest.008": [
+      {
+        "kit": "primary_kit",
+        "score": 8.4,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 8.4,
+        "passed": true
+      }
+    ],
+    "almanac.quest.009": [
+      {
+        "kit": "primary_kit",
+        "score": 2.8,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 2.8,
+        "passed": true
+      }
+    ],
+    "almanac.quest.010": [
+      {
+        "kit": "primary_kit",
+        "score": 4.9,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 4.9,
+        "passed": true
+      }
+    ],
+    "almanac.quest.011": [
+      {
+        "kit": "primary_kit",
+        "score": 17.5,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 17.5,
+        "passed": true
+      }
+    ],
+    "almanac.quest.012": [
+      {
+        "kit": "primary_kit",
+        "score": 126.0,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 126.0,
+        "passed": true
+      }
+    ],
+    "almanac.quest.013": [
+      {
+        "kit": "primary_kit",
+        "score": 5.6,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 5.6,
+        "passed": true
+      }
+    ],
+    "almanac.quest.014": [
+      {
+        "kit": "primary_kit",
+        "score": 42.857,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 42.857,
+        "passed": true
+      }
+    ],
+    "almanac.quest.015": [
+      {
+        "kit": "primary_kit",
+        "score": 3.5,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 3.5,
+        "passed": true
+      }
+    ],
+    "almanac.quest.016": [
+      {
+        "kit": "primary_kit",
+        "score": 135.714,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 135.714,
+        "passed": true
+      }
+    ],
+    "almanac.quest.017": [
+      {
+        "kit": "primary_kit",
+        "score": 135.714,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 135.714,
+        "passed": true
+      }
+    ],
+    "almanac.quest.018": [
+      {
+        "kit": "primary_kit",
+        "score": 121.429,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 121.429,
+        "passed": true
+      }
+    ],
+    "almanac.quest.019": [
+      {
+        "kit": "primary_kit",
+        "score": 1.75,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 1.75,
+        "passed": true
+      }
+    ],
+    "almanac.quest.020": [
+      {
+        "kit": "primary_kit",
+        "score": 14.286,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 14.286,
+        "passed": true
+      }
+    ],
+    "almanac.quest.021": [
+      {
+        "kit": "primary_kit",
+        "score": 2.8,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 2.8,
+        "passed": true
+      }
+    ],
+    "almanac.quest.022": [
+      {
+        "kit": "primary_kit",
+        "score": 4.2,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 4.2,
+        "passed": true
+      }
+    ],
+    "almanac.quest.023": [
+      {
+        "kit": "primary_kit",
+        "score": 2.8,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 2.8,
+        "passed": true
+      }
+    ],
+    "almanac.quest.024": [
+      {
+        "kit": "primary_kit",
+        "score": 5.6,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 5.6,
+        "passed": true
+      }
+    ],
+    "almanac.quest.025": [
+      {
+        "kit": "primary_kit",
+        "score": 5.6,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 5.6,
+        "passed": true
+      }
+    ],
+    "almanac.quest.026": [
+      {
+        "kit": "primary_kit",
+        "score": 131.429,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 131.429,
+        "passed": true
+      }
+    ],
+    "almanac.quest.027": [
+      {
+        "kit": "primary_kit",
+        "score": 8.4,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 8.4,
+        "passed": true
+      }
+    ],
+    "almanac.quest.028": [
+      {
+        "kit": "primary_kit",
+        "score": 125.714,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 125.714,
+        "passed": true
+      }
+    ],
+    "almanac.quest.029": [
+      {
+        "kit": "primary_kit",
+        "score": 4.2,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 4.2,
+        "passed": true
+      }
+    ],
+    "almanac.quest.030": [
+      {
+        "kit": "primary_kit",
+        "score": 8.4,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 8.4,
+        "passed": true
+      }
+    ],
+    "almanac.quest.031": [
+      {
+        "kit": "primary_kit",
+        "score": 142.857,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 142.857,
+        "passed": true
+      }
+    ],
+    "almanac.quest.032": [
+      {
+        "kit": "primary_kit",
+        "score": 42.857,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 42.857,
+        "passed": true
+      }
+    ],
+    "almanac.quest.033": [
+      {
+        "kit": "primary_kit",
+        "score": 57.143,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 57.143,
+        "passed": true
+      }
+    ],
+    "almanac.quest.034": [
+      {
+        "kit": "primary_kit",
+        "score": 7.0,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 7.0,
+        "passed": true
+      }
+    ],
+    "almanac.quest.035": [
+      {
+        "kit": "primary_kit",
+        "score": 10.5,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 10.5,
+        "passed": true
+      }
+    ],
+    "almanac.quest.036": [
+      {
+        "kit": "primary_kit",
+        "score": 121.429,
+        "passed": true
+      },
+      {
+        "kit": "alternative_kit",
+        "score": 121.429,
+        "passed": true
+      }
+    ]
+  }
+}

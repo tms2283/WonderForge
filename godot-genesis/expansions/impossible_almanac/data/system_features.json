@@ -1,0 +1,114 @@
+{
+  "schema": "wonderforge.expansion.system-features.v1",
+  "status": "FEATURE_PROPOSALS_NOT_RUNTIME_CONNECTED",
+  "features": [
+    {
+      "id": "almanac.feature.memory_of_machines",
+      "name": "Machines remember experiments",
+      "pitch": "Every tested machine retains a small summary: last alteration, measurement, two previous runs, and a subtle physical scar or patina.",
+      "integration_approach": "record only explicit trusted trial events; preserve design ownership; sample bounded history",
+      "player_experience": "No invisible stat change; player sees exactly what was measured and which settings changed.",
+      "acceptance_gates": "journal and blueprint persistence; 5-minute tests; opt-in patina; Pi cap 32 summaries",
+      "implementation_status": "FEATURE_PROPOSAL_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.feature.rumor_engine",
+      "name": "Rumors with evidence",
+      "pitch": "NPCs talk about unverified phenomena until the player tests them. Rumors can be wrong, partially right or true, with a field guide correction.",
+      "integration_approach": "region-scoped rumor state from authored hypotheses; source-identified claims only",
+      "player_experience": "The mystery is solved by observation, not by selecting the author-approved opinion.",
+      "acceptance_gates": "authored false claims; distinct fact and fiction labels; no real-world misinformation",
+      "implementation_status": "FEATURE_PROPOSAL_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.feature.friendly_fails",
+      "name": "Interesting failures",
+      "pitch": "A failed invention changes animation and NPC reactions rather than wiping resources. The next test is easier to read, not magically successful.",
+      "integration_approach": "non-destructive attempt state; contextual reversible feedback",
+      "player_experience": "The player can fail repeatedly, laugh and improve without losing rare items.",
+      "acceptance_gates": "six scripted error types; recovery; no dead-end progression",
+      "implementation_status": "FEATURE_PROPOSAL_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.feature.acoustic_explorer",
+      "name": "Quiet echo cartography",
+      "pitch": "Survey caverns by placing bounded acoustic pingers and watching travel-time rings map safe routes.",
+      "integration_approach": "prebaked or deterministic 2D ray probes on Pi",
+      "player_experience": "Players infer location from multiple measurements and see uncertainty cones.",
+      "acceptance_gates": "subtitles and visual pulses; volume cap; no real sonar claims",
+      "implementation_status": "FEATURE_PROPOSAL_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.feature.signal_weaver",
+      "name": "Wires that tell stories",
+      "pitch": "Visual logic nodes for timer, debounce, comparison, relay and manual override, feeding in-world machines.",
+      "integration_approach": "compiled safe node graph; no code eval or GPIO",
+      "player_experience": "Changing a threshold has immediately observable consequences and visible feedback.",
+      "acceptance_gates": "cycle detection, max nodes, hardware-safe only; Pi graph cap 64",
+      "implementation_status": "FEATURE_PROPOSAL_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.feature.repair_not_replace",
+      "name": "Repair economy",
+      "pitch": "A broken machine can be fixed, salvaged or redesigned. No quest requires pointless resource extraction.",
+      "integration_approach": "resource deltas ledger; part ownership; rollback",
+      "player_experience": "Players choose economical vs elegant vs accessible solutions with real tradeoffs.",
+      "acceptance_gates": "no resource dupes; repeat/reload idempotency; save migrations",
+      "implementation_status": "FEATURE_PROPOSAL_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.feature.forecast_with_uncertainty",
+      "name": "Honest forecasts",
+      "pitch": "Weather, machinery and trade predictions show model confidence and observable uncertainty ranges, not false prophecy.",
+      "integration_approach": "bounded seeded world weather with visible input variables",
+      "player_experience": "Two models can disagree; correction raises understanding, not a hidden IQ stat.",
+      "acceptance_gates": "never confuse simulated weather with real-world predictions",
+      "implementation_status": "FEATURE_PROPOSAL_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.feature.storybook_horizons",
+      "name": "World reacts with visible layers",
+      "pitch": "Bridge traffic, bakery smoke, lantern lights, birds and garden growth appear after verified world events.",
+      "integration_approach": "event-driven scene states; low-cost LOD replacements",
+      "player_experience": "Rewards feel tangible without spawning hundreds of independent NPC simulations.",
+      "acceptance_gates": "idempotent state; visual validation; Explorer asset budgets",
+      "implementation_status": "FEATURE_PROPOSAL_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.feature.two_inventors",
+      "name": "Sequential family collaboration",
+      "pitch": "A blueprint can be privately exported to the common Team Forge as a deliberate, reviewed snapshot with comments and alternatives.",
+      "integration_approach": "explicit opt-in snapshot copy, no shared game account or cross-user reads",
+      "player_experience": "One sibling can improve a different hypothesis without overwriting the original.",
+      "acceptance_gates": "audit trail, user-permission tests, no auto sharing",
+      "implementation_status": "FEATURE_PROPOSAL_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.feature.rover_personality",
+      "name": "Machines grow personality without AI dependency",
+      "pitch": "Small authored reactions combine machine silhouette, paint scars and measured history. A slow safe rover feels proud, a twitchy racer sounds impatient.",
+      "integration_approach": "deterministic cosmetic cues only; no model required",
+      "player_experience": "Character comes from physical behavior rather than intrusive canned narration.",
+      "acceptance_gates": "disable chatter; no deceptive sentience claims",
+      "implementation_status": "FEATURE_PROPOSAL_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.feature.secret_science",
+      "name": "Hidden labs, not hidden paywalls",
+      "pitch": "Exploration reveals optional short experiments, dioramas, weird tools and lore with readable clue chains.",
+      "integration_approach": "authored rare triggers + discoverable hints + no opaque impossible conditions",
+      "player_experience": "Secrets reward attention, experimentation and humor; never block main quest.",
+      "acceptance_gates": "accessible clue option; no mandatory timed reflex challenge",
+      "implementation_status": "FEATURE_PROPOSAL_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.feature.mentor_as_colleague",
+      "name": "ORBIT asks better questions",
+      "pitch": "Optional offline guide helps form hypotheses, suggests one-variable tests and explains uncertainty without generating actions.",
+      "integration_approach": "read-only local game context; fixed bounds; no shell/files/GPIO/network",
+      "player_experience": "Players feel like inventors, not quiz takers. The model never judges success.",
+      "acceptance_gates": "offline scripted fallback, consent to local model, human review of all drafts",
+      "implementation_status": "FEATURE_PROPOSAL_NOT_RUNTIME_CONNECTED"
+    }
+  ]
+}

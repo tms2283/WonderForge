@@ -1,0 +1,8 @@
+{
+  "engine_required": "4.7.2",
+  "project": "/mnt/data/WonderForge_Almanac_Standalone_Godot_v0.5",
+  "checks": {},
+  "created_utc": "2026-11-24T19:12:54.781429+00:00",
+  "status": "NOT_RUN",
+  "reason": "Godot engine not installed or path not found"
+}

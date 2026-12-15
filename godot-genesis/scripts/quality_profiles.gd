@@ -5,25 +5,25 @@ class_name GenesisQualityProfiles
 # This governs only budgets and purely visual effects. Do not put progression flags here.
 const PRESETS := {
 	"explorer": {
-		"label":"Explorer / Raspberry Pi 4B",
-		"terrain_segments":56, "tree_instances":110,
-		"camera_far":165.0, "shadow_distance":55.0,
-		"fog_density":0.011, "sun_shadows":false, "fps_cap":30,
-		"resolution_scale":0.75,
+		"label": "Explorer / Raspberry Pi 4B",
+		"terrain_segments": 56, "tree_instances": 110, "grass_instances": 420,
+		"camera_far": 185.0, "shadow_distance": 55.0,
+		"fog_density": 0.0022, "sun_shadows": false, "fps_cap": 30,
+		"resolution_scale": 0.75,
 	},
 	"creator": {
-		"label":"Creator / Desktop & Laptop",
-		"terrain_segments":82, "tree_instances":300,
-		"camera_far":320.0, "shadow_distance":100.0,
-		"fog_density":0.006, "sun_shadows":true, "fps_cap":60,
-		"resolution_scale":1.0,
+		"label": "Creator / Desktop & Laptop",
+		"terrain_segments": 86, "tree_instances": 320, "grass_instances": 1450,
+		"camera_far": 340.0, "shadow_distance": 110.0,
+		"fog_density": 0.0016, "sun_shadows": true, "fps_cap": 60,
+		"resolution_scale": 1.0,
 	},
 	"ultra": {
-		"label":"Ultra / Gaming PC",
-		"terrain_segments":116, "tree_instances":600,
-		"camera_far":450.0, "shadow_distance":160.0,
-		"fog_density":0.004, "sun_shadows":true, "fps_cap":0,
-		"resolution_scale":1.0,
+		"label": "Ultra / Gaming PC",
+		"terrain_segments": 118, "tree_instances": 600, "grass_instances": 2400,
+		"camera_far": 460.0, "shadow_distance": 170.0,
+		"fog_density": 0.0012, "sun_shadows": true, "fps_cap": 0,
+		"resolution_scale": 1.0,
 	}
 }
 

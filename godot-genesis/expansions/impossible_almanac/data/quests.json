@@ -1,0 +1,3214 @@
+{
+  "schema": "wonderforge.expansion.quests.v1",
+  "status": "CONTENT_SPEC_ONLY_NOT_RUNTIME_CONNECTED",
+  "summary": {
+    "quest_count": 36,
+    "primary_chapters": 6,
+    "main_quests": 24,
+    "side_quests": 12
+  },
+  "quests": [
+    {
+      "id": "almanac.quest.001",
+      "title": "The Bridge That Apologized",
+      "region": "Founders Valley",
+      "kind": "chapter",
+      "chapter": "The First Wrong Prediction",
+      "npc_id": "almanac.npc.mira",
+      "hook": "The village bridge has installed a polite warning bell and refuses to support loaded carts.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Load paths, beam stiffness and evidence under consistent test mass",
+      "required_machine_task": "Build a cross-braced bridge segment or reinforce the old one.",
+      "valid_solution_families": [
+        "Use a timber truss with triangular supports.",
+        "Use a lower arch of reclaimed stone with shorter span."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Inspect the bent midspan and compare the unloaded and loaded survey marks.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_001"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_001",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a cross-braced bridge segment or reinforce the old one.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_001",
+            "metric": "midspan_deflection_m",
+            "comparison": "lte",
+            "target": 0.4,
+            "unit": "m"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_001"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Escort a loaded supply cart across the repaired crossing.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_001"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Allow a lightweight delivery on the detour and offer free material recycling; no quest lockout.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.001",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "Daily villagers and delivery carts actually resume crossing; an old shortcut opens.",
+      "comedic_detail": "The bridge says sorry every time the player jumps on it.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.002",
+      "title": "The Windmill With Stage Fright",
+      "region": "Founders Valley",
+      "kind": "chapter",
+      "chapter": "The First Wrong Prediction",
+      "npc_id": "almanac.npc.toma",
+      "hook": "The Festival Windmill spins beautifully until someone watches; the bakehouse is cold.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.001"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Energy conversion, gearing and variability",
+      "required_machine_task": "Align a rotor and transmission so the flour mill operates in varying gusts.",
+      "valid_solution_families": [
+        "Build a yaw-controlled hub that tracks the gusts.",
+        "Set a low-geared fixed rotor for the prevailing wind."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Examine the yaw vane, bearing temperature model and wind direction flags.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_002"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_002",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Align a rotor and transmission so the flour mill operates in varying gusts.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_002",
+            "metric": "mill_output_kw_model",
+            "comparison": "gte",
+            "target": 2.5,
+            "unit": "sim-kW"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_002"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Deliver a working batch of festival bread to the town square.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_002"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Let the player rent a hand-crank while designing; a partial bread delivery still helps.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.002",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "The baker's ovens warm and the festival music gains a percussion layer.",
+      "comedic_detail": "A dramatic gust makes the windmill bow to imaginary applause.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.003",
+      "title": "The Express Delivery of Absolutely Nothing",
+      "region": "Founders Valley",
+      "kind": "chapter",
+      "chapter": "The First Wrong Prediction",
+      "npc_id": "almanac.npc.rivet",
+      "hook": "A courier asks you to deliver a sealed crate that is apparently empty but extremely fragile.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.002"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Acceleration, impulse, damping and controlled variables",
+      "required_machine_task": "Tune a sprung cargo rover for a delicate trip over cobbles and ramps.",
+      "valid_solution_families": [
+        "Use low-speed gearing and soft suspension.",
+        "Use a wide low-center chassis with shock damping."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Compare crate scale readings before and after a short vibration test.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_003"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_003",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Tune a sprung cargo rover for a delicate trip over cobbles and ramps.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_003",
+            "metric": "cargo_shock_index",
+            "comparison": "lte",
+            "target": 18.0,
+            "unit": "game-shock"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_003"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Deliver the crate intact to the inventor's archive and reveal its paper blueprint.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_003"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Provide a pedestrian handcart shortcut with a longer timed route, not a fail state.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.003",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "The archive gains the first Almanac page and a blueprint comparison table.",
+      "comedic_detail": "The crate contains a diagram of a box labeled THIS SIDE UP, upside down.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.004",
+      "title": "The Lighthouse That Could Not See",
+      "region": "Founders Valley",
+      "kind": "chapter",
+      "chapter": "The First Wrong Prediction",
+      "npc_id": "almanac.npc.luma",
+      "hook": "A beacon tower shines behind a wall of fog and everyone blames the bulb.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.003"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Optics, scatter, geometry and measurement",
+      "required_machine_task": "Build a rotating mirror or elevated low-power signal array.",
+      "valid_solution_families": [
+        "Lift a modest lamp above the densest fog.",
+        "Route a synchronized chain of low-energy guide lights."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Inspect condensation, lens tilt and line-of-sight targets on nearby hills.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_004"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_004",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a rotating mirror or elevated low-power signal array.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_004",
+            "metric": "wayfinding_visibility_score",
+            "comparison": "gte",
+            "target": 70.0,
+            "unit": "game-score"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_004"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Guide a night barge through the markers without a collision.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_004"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Allow daytime passage using flags and a slower barge route.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.004",
+        "chapter_page": true,
+        "currency_items": []
+      },
+      "persistent_world_change": "Night boats return, docks animate and the Almanac signals its next region.",
+      "comedic_detail": "A pompous moth petitions to become an official navigation consultant.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.005",
+      "title": "The Great Machine Sock Mystery",
+      "region": "Founders Valley",
+      "kind": "side",
+      "chapter": "The First Wrong Prediction",
+      "npc_id": "almanac.npc.biscuit",
+      "hook": "The workshop's automatic sorter insists it is losing left socks to an alternate dimension.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.001"
+      ],
+      "recommended_player_min_minutes": 6,
+      "recommended_player_max_minutes": 14,
+      "learning_goal": "Classification, false positives and robust sensor placement",
+      "required_machine_task": "Build a color-sensing sorter with a reject chute for unknown items.",
+      "valid_solution_families": [
+        "Use a camera-color filter in a light box.",
+        "Use a mechanical size-and-weight separator without electronics."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Check the sorting chute, loose conveyor and the actual count at each bin.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_005"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_005",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a color-sensing sorter with a reject chute for unknown items.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_005",
+            "metric": "sorting_accuracy_pct",
+            "comparison": "gte",
+            "target": 90.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_005"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Return sorted laundry to the workers and expose the missing belt flap.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_005"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Manual sorting completes delivery while the player earns a smaller badge.",
+      "rewards": {
+        "guild_reputation": 4,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.005",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "Workers stop wearing mismatched socks; hidden object enters the workshop.",
+      "comedic_detail": "One sock earns a certificate of independent exploration.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.006",
+      "title": "The Municipal Puddle",
+      "region": "Founders Valley",
+      "kind": "side",
+      "chapter": "The First Wrong Prediction",
+      "npc_id": "almanac.npc.mira",
+      "hook": "A tiny puddle has been declared an inland sea by the village planning committee.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.001"
+      ],
+      "recommended_player_min_minutes": 6,
+      "recommended_player_max_minutes": 14,
+      "learning_goal": "Hydrology, gradients and environmental tradeoffs",
+      "required_machine_task": "Lay a shallow drainage path or water-diverting boardwalk.",
+      "valid_solution_families": [
+        "Use permeable gravel and a small weir.",
+        "Build a raised walkway that avoids the water entirely."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Measure the slope and compare surface runoff on three stones.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_006"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_006",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Lay a shallow drainage path or water-diverting boardwalk.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_006",
+            "metric": "puddle_depth_cm",
+            "comparison": "lte",
+            "target": 3.0,
+            "unit": "cm"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_006"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Open the path for travelers without draining the nearby frog pond.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_006"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Frog habitat protected even if the player opts for boardwalk instead of drainage.",
+      "rewards": {
+        "guild_reputation": 4,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.006",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "The path becomes clear and the frog pond stays lively.",
+      "comedic_detail": "The mayor unveils an enormous MINOR NAVIGABLE WATERWAY sign.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.007",
+      "title": "The Elevator That Retired",
+      "region": "Sky Citadels",
+      "kind": "chapter",
+      "chapter": "Above the Measurement Line",
+      "npc_id": "almanac.npc.elio",
+      "hook": "The cliff lift stops one platform short and publishes a retirement notice.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.004"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Counterweights, force balance and braking",
+      "required_machine_task": "Rebalance the lift with counterweights and a safety-brake mechanism.",
+      "valid_solution_families": [
+        "Add a heavier counterweight with controlled braking.",
+        "Reduce carriage load and use two staged trips."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Survey cable lengths and record the unloaded counterweight travel.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_007"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_007",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Rebalance the lift with counterweights and a safety-brake mechanism.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_007",
+            "metric": "lift_imbalance_pct",
+            "comparison": "lte",
+            "target": 8.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_007"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Move the stranded astronomer and equipment to the upper terrace safely.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_007"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Restore a footpath with a slow climbing scaffold if mechanical lift fails.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.007",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "Visitors reach the observatory, and a floating page appears in its telescope.",
+      "comedic_detail": "The elevator requests a pension of three polished washers.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.008",
+      "title": "A Weather Vane's Fifth Opinion",
+      "region": "Sky Citadels",
+      "kind": "chapter",
+      "chapter": "Above the Measurement Line",
+      "npc_id": "almanac.npc.fenn",
+      "hook": "Four wind stations disagree about a gust that seems to come from below.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.007"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Calibration, vector sampling and uncertainty",
+      "required_machine_task": "Build a three-axis wind rig or deploy two independent anemometer rovers.",
+      "valid_solution_families": [
+        "Calibrate a high-mounted vane with repeated samples.",
+        "Fuse two sensor readings and reject a bad outlier."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Compare vane alignment across elevations and check the instrument zero.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_008"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_008",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a three-axis wind rig or deploy two independent anemometer rovers.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_008",
+            "metric": "wind_vector_error_deg",
+            "comparison": "lte",
+            "target": 12.0,
+            "unit": "degrees"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_008"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Chart a safe glider corridor through the station archipelago.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_008"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "A cautious ferry route remains available when flight data is uncertain.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.008",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "A wind corridor becomes traversable and clouds reveal a hidden island.",
+      "comedic_detail": "A weather vane votes for the fifth direction: diagonally impressive.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.009",
+      "title": "The Constellation That Misplaced North",
+      "region": "Sky Citadels",
+      "kind": "chapter",
+      "chapter": "Above the Measurement Line",
+      "npc_id": "almanac.npc.astra",
+      "hook": "The city's famous star compass points to the bakery instead of north.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.008"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Triangulation, rotation and reference frames",
+      "required_machine_task": "Rebuild a stabilized gimbal mount with reference markers.",
+      "valid_solution_families": [
+        "Use repeatable star-angle triangulation.",
+        "Use surveyed land beacons for a daytime calibration."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Study three landmarks and compare celestial bearings in the observatory.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_009"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_009",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Rebuild a stabilized gimbal mount with reference markers.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_009",
+            "metric": "bearing_error_deg",
+            "comparison": "lte",
+            "target": 4.0,
+            "unit": "degrees"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_009"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Publish a corrected sky map and unlock the long-distance route.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_009"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Both routes earn credit if evidence is recorded; no forced astronomy quiz.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.009",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "The sky map redraws and expedition gliders receive corrected waypoint lamps.",
+      "comedic_detail": "The defective compass insists north is wherever pastries are.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.010",
+      "title": "Rescue in the Hanging Orchard",
+      "region": "Sky Citadels",
+      "kind": "chapter",
+      "chapter": "Above the Measurement Line",
+      "npc_id": "almanac.npc.pebble",
+      "hook": "An orchard basket drifts above a ravine with harvest drones stuck inside.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.009"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Oscillations, damping and motion constraints",
+      "required_machine_task": "Build a damped rescue trolley or stabilized lift platform.",
+      "valid_solution_families": [
+        "Attach a tunable spring-damper to the trolley.",
+        "Use two counter-tensioned guy lines and a slow winch."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Observe cable oscillations and map the drone approach windows.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_010"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_010",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a damped rescue trolley or stabilized lift platform.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_010",
+            "metric": "platform_swing_deg",
+            "comparison": "lte",
+            "target": 7.0,
+            "unit": "degrees"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_010"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Return the basket to the orchard without injuring the nesting birds.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_010"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "The player can recover drones one by one from a safer anchor point.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.010",
+        "chapter_page": true,
+        "currency_items": []
+      },
+      "persistent_world_change": "The orchard reopens, fruit carts move and another Almanac signal is recorded.",
+      "comedic_detail": "The drones demand hazard pay in apples.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.011",
+      "title": "The Mayor of Clouds",
+      "region": "Sky Citadels",
+      "kind": "side",
+      "chapter": "Above the Measurement Line",
+      "npc_id": "almanac.npc.fenn",
+      "hook": "A fluffy cloud has won an unofficial mayoral election and demands an official address.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.007"
+      ],
+      "recommended_player_min_minutes": 6,
+      "recommended_player_max_minutes": 14,
+      "learning_goal": "Prediction, advection and prediction error",
+      "required_machine_task": "Design a lightweight weather station and floating sign anchor.",
+      "valid_solution_families": [
+        "Use wind measurements and extrapolation.",
+        "Use a tethered balloon for direct observation."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Measure the cloud's approximate drift in two time windows.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_011"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_011",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Design a lightweight weather station and floating sign anchor.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_011",
+            "metric": "drift_prediction_error_m",
+            "comparison": "lte",
+            "target": 25.0,
+            "unit": "m"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_011"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Place the honorary sign where the cloud will be observed, not where it was.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_011"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "If prediction misses, the sign stays as a charming sky landmark anyway.",
+      "rewards": {
+        "guild_reputation": 4,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.011",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "An optional weather station and cloud-shaped emblem appear.",
+      "comedic_detail": "The cloud's campaign promises include more shade and fewer spreadsheets.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.012",
+      "title": "The World's Most Diplomatic Kite",
+      "region": "Sky Citadels",
+      "kind": "side",
+      "chapter": "Above the Measurement Line",
+      "npc_id": "almanac.npc.elio",
+      "hook": "Two guilds claim the same kite; it is currently stuck between their islands.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.007"
+      ],
+      "recommended_player_min_minutes": 6,
+      "recommended_player_max_minutes": 14,
+      "learning_goal": "Tension, compromise and fair optimization",
+      "required_machine_task": "Build a detachable bridle or neutral winch retrieval system.",
+      "valid_solution_families": [
+        "Use a balanced pulley on the central spar.",
+        "Use a remote glider with low-tension retrieval."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Inspect line tension from both anchor points.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_012"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_012",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a detachable bridle or neutral winch retrieval system.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_012",
+            "metric": "tether_peak_force_model",
+            "comparison": "lte",
+            "target": 180.0,
+            "unit": "game-N"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_012"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Return the kite to a shared festival mast instead of choosing a side.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_012"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Both guilds keep a shared copy of the decorative blueprint.",
+      "rewards": {
+        "guild_reputation": 4,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.012",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "A two-color kite joins the sky festival decorations.",
+      "comedic_detail": "The kite files a petition for joint custody of itself.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.013",
+      "title": "The Clockwork Shift Change",
+      "region": "Copperwild",
+      "kind": "chapter",
+      "chapter": "The Clockwork Misunderstanding",
+      "npc_id": "almanac.npc.gearhart",
+      "hook": "Every clock in the factory agrees it is late; the shift workers disagree.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.010"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Periodicity, calibration and tolerances",
+      "required_machine_task": "Build a regulated escapement or digital reference oscillator.",
+      "valid_solution_families": [
+        "Tune pendulum length and reduce friction.",
+        "Use an electronic oscillator with battery backup."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Compare a pendulum period with two independently marked reference intervals.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_013"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_013",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a regulated escapement or digital reference oscillator.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_013",
+            "metric": "time_drift_s_per_hour",
+            "comparison": "lte",
+            "target": 8.0,
+            "unit": "s/hour"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_013"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Synchronize the foundry bell and preserve safe shift changes.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_013"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "A manual whistle schedule keeps workers safe until calibration is finished.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.013",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "The central clock tower ticks properly and the market shifts on time.",
+      "comedic_detail": "A clock declares Tuesday to be a rounding error.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.014",
+      "title": "The Coffee-Powered Workshop",
+      "region": "Copperwild",
+      "kind": "chapter",
+      "chapter": "The Clockwork Misunderstanding",
+      "npc_id": "almanac.npc.pip",
+      "hook": "The city's espresso boiler has hijacked the steam plant in an emergency.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.013"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Heat recovery, efficiency and prioritization",
+      "required_machine_task": "Build a safe game-scale heat-exchanger loop and load-priority valve.",
+      "valid_solution_families": [
+        "Recover waste heat into the mill's water loop.",
+        "Shift noncritical factory loads to stored energy."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Inspect pressure indicators and compare two legitimate steam loads in the game simulation.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_014"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_014",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a safe game-scale heat-exchanger loop and load-priority valve.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_014",
+            "metric": "waste_heat_recovered_pct",
+            "comparison": "gte",
+            "target": 30.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_014"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Supply power to the morning machine line without stopping the café.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_014"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Allow a manual morning production shift with no unsafe pressure experiment.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.014",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "The café and workshop lights illuminate together.",
+      "comedic_detail": "Coffee orders are displayed in units of mechanical torque.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.015",
+      "title": "The Conveyor That Ate Tuesdays",
+      "region": "Copperwild",
+      "kind": "chapter",
+      "chapter": "The Clockwork Misunderstanding",
+      "npc_id": "almanac.npc.pip",
+      "hook": "Conveyor parcels arrive yesterday or never; the sorting computer blames time travel.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.014"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Feedback, slip, reliability and sensor validation",
+      "required_machine_task": "Build a closed-loop belt governor and jam detector.",
+      "valid_solution_families": [
+        "Add encoder feedback and adaptive torque.",
+        "Reduce belt speed and add a mechanical slipping clutch."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Inspect speed sensor pulses and loose drive-belt slip.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_015"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_015",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a closed-loop belt governor and jam detector.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_015",
+            "metric": "package_miss_rate_pct",
+            "comparison": "lte",
+            "target": 5.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_015"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Route the archive packages through the restored depot.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_015"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Workers can complete a slow hand-sort and still advance the narrative.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.015",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "Deliveries resume, the town clock gains missing pages and a secret route unlocks.",
+      "comedic_detail": "The machine's error log contains only the sentence IT WAS TUESDAY.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.016",
+      "title": "A Bell for the Forgotten Foundry",
+      "region": "Copperwild",
+      "kind": "chapter",
+      "chapter": "The Clockwork Misunderstanding",
+      "npc_id": "almanac.npc.gearhart",
+      "hook": "An old foundry's warning bell rings too softly to be heard over the machinery.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.015"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Resonance, accessible warnings and coverage",
+      "required_machine_task": "Build a resonant striker, mechanical bell crank or visual alarm array.",
+      "valid_solution_families": [
+        "Amplify mechanical impulse with a tuned striker.",
+        "Distribute visible light signals rather than make a louder bell."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Map sound levels at three game-world listening stations.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_016"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_016",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a resonant striker, mechanical bell crank or visual alarm array.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_016",
+            "metric": "warning_coverage_pct",
+            "comparison": "gte",
+            "target": 95.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_016"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Run a safe evacuation drill without forcing exposure to loud audio.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_016"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Accessibility routes get full credit; no audio-only mandatory solution.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.016",
+        "chapter_page": true,
+        "currency_items": []
+      },
+      "persistent_world_change": "The foundry safely reopens and workers acknowledge the new alert system.",
+      "comedic_detail": "The bell is labeled DO NOT RING WITHOUT REASONABLE DRAMA.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.017",
+      "title": "The Printer With an Opinion",
+      "region": "Copperwild",
+      "kind": "side",
+      "chapter": "The Clockwork Misunderstanding",
+      "npc_id": "almanac.npc.pip",
+      "hook": "A label printer refuses to print anything except elaborate compliments about itself.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.013"
+      ],
+      "recommended_player_min_minutes": 6,
+      "recommended_player_max_minutes": 14,
+      "learning_goal": "Tolerance, alignment and accessibility",
+      "required_machine_task": "Build a paper guide and align the printhead with a calibration jig.",
+      "valid_solution_families": [
+        "Use a self-centering roller and optical check.",
+        "Install a mechanical stop and wider high-contrast print."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Compare two bar-code test sheets and verify scanner tolerance.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_017"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_017",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a paper guide and align the printhead with a calibration jig.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_017",
+            "metric": "label_readability_pct",
+            "comparison": "gte",
+            "target": 95.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_017"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Ship correctly labeled crates to the station.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_017"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "A hand-written inventory list is a slower valid workaround.",
+      "rewards": {
+        "guild_reputation": 4,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.017",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "Crates gain legible labels and a secret printer dialogue option appears.",
+      "comedic_detail": "The printer's finest achievement is a label reading EXCEPTIONALLY HUMBLE PRINTER.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.018",
+      "title": "The Department of Missing Nuts",
+      "region": "Copperwild",
+      "kind": "side",
+      "chapter": "The Clockwork Misunderstanding",
+      "npc_id": "almanac.npc.gearhart",
+      "hook": "The municipal department for missing bolts employs fourteen filing cabinets and no magnets.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.013"
+      ],
+      "recommended_player_min_minutes": 6,
+      "recommended_player_max_minutes": 14,
+      "learning_goal": "Magnetic materials, classification and auditing",
+      "required_machine_task": "Design a safe magnetic retrieval cart and inventory tally.",
+      "valid_solution_families": [
+        "Use a shielded magnetic cart for ferrous bolts.",
+        "Use trays and visual counting for nonmagnetic parts."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Investigate which ferrous parts were actually lost versus miscounted.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_018"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_018",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Design a safe magnetic retrieval cart and inventory tally.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_018",
+            "metric": "recovered_part_pct",
+            "comparison": "gte",
+            "target": 85.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_018"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Return the missing fittings and publish a corrected inventory.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_018"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "A manual audit can complete the quest without magnetic machinery.",
+      "rewards": {
+        "guild_reputation": 4,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.018",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "The department replaces its cabinets with a useful small workshop.",
+      "comedic_detail": "The final filing cabinet contains a single paperclip and a thank-you note.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.019",
+      "title": "Echoes Have Addresses",
+      "region": "Crystal Deep",
+      "kind": "chapter",
+      "chapter": "Where Echoes Keep Records",
+      "npc_id": "almanac.npc.echo",
+      "hook": "Cave maps show a corridor that appears only after a very particular echo.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.016"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Time-of-flight, triangulation and error bounds",
+      "required_machine_task": "Arrange controlled acoustic reflectors to triangulate the hidden chamber.",
+      "valid_solution_families": [
+        "Use three timed echo sources and triangulation.",
+        "Use a moving source and a stable reflector reference."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Take time-of-flight observations from multiple safe fixed stations.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_019"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_019",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Arrange controlled acoustic reflectors to triangulate the hidden chamber.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_019",
+            "metric": "echo_location_error_m",
+            "comparison": "lte",
+            "target": 2.5,
+            "unit": "m"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_019"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Open an illuminated survey path without disturbing fragile crystals.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_019"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "The cave guide can reveal a slower accessible walkaround.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.019",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "The hidden archive of geological sketches opens.",
+      "comedic_detail": "A cave echo begins replying with polite meeting minutes.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.020",
+      "title": "The Underground Train That Hated Hills",
+      "region": "Crystal Deep",
+      "kind": "chapter",
+      "chapter": "Where Echoes Keep Records",
+      "npc_id": "almanac.npc.doro",
+      "hook": "A mine trolley pulls beautifully downhill and refuses a tiny rise.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.019"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Gravity, torque, traction and counterweight design",
+      "required_machine_task": "Build a counterbalanced haulage trolley or improved low-speed drive.",
+      "valid_solution_families": [
+        "Reduce payload per trip with high-torque gearing.",
+        "Use a fixed winch or counterweight with a secured line."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Map incline, wheel mass and trailer load before selecting a solution.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_020"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_020",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a counterbalanced haulage trolley or improved low-speed drive.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_020",
+            "metric": "grade_climb_percent",
+            "comparison": "gte",
+            "target": 10.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_020"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Deliver emergency lantern parts to the next tunnel station.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_020"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "The guide offers a walkable supply route for small loads.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.020",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "The subterranean rail resumes and safer lamps illuminate the tunnel.",
+      "comedic_detail": "The trolley has framed the phrase GOING DOWNHILL IS A PERSONALITY.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.021",
+      "title": "The Sleepy Aquifer",
+      "region": "Crystal Deep",
+      "kind": "chapter",
+      "chapter": "Where Echoes Keep Records",
+      "npc_id": "almanac.npc.doro",
+      "hook": "The aquifer's water level changes every time the gauge's owner falls asleep.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.020"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Sensor noise, sampling and uncertainty",
+      "required_machine_task": "Build a slow-flow sampling rig or redundant level instrument.",
+      "valid_solution_families": [
+        "Use a float gauge with debounce and mechanical filter.",
+        "Use two different sensors and fuse results."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Compare float-gauge readings with a second independent sensor.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_021"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_021",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a slow-flow sampling rig or redundant level instrument.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_021",
+            "metric": "water_level_error_cm",
+            "comparison": "lte",
+            "target": 4.0,
+            "unit": "cm"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_021"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Set a conservative overflow marker for the village canal.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_021"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "The quest accepts cautious warnings when measurements disagree.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.021",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "Canal markers gain correct levels and a seasonal field-guide exhibit.",
+      "comedic_detail": "The gauge is officially promoted from Maybe to Probably.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.022",
+      "title": "The Shadow That Was a Mirror",
+      "region": "Crystal Deep",
+      "kind": "chapter",
+      "chapter": "Where Echoes Keep Records",
+      "npc_id": "almanac.npc.echo",
+      "hook": "Miners insist something moves in the cavern at night; the only witness is a lantern.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.021"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Reflection, observation and avoiding premature conclusions",
+      "required_machine_task": "Build a safe adjustable mirror and diffuse lamp inspection rig.",
+      "valid_solution_families": [
+        "Re-aim the existing lamp and test sight lines.",
+        "Add frosted diffusers and compare reflected intensity."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Recreate the sightings and map mirrored sight lines without frightening wildlife.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_022"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_022",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a safe adjustable mirror and diffuse lamp inspection rig.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_022",
+            "metric": "reflection_path_error_deg",
+            "comparison": "lte",
+            "target": 6.0,
+            "unit": "degrees"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_022"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Explain the phenomenon to the miners and install noninvasive lighting.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_022"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "A local guide can show the reflection by a daytime walk.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.022",
+        "chapter_page": true,
+        "currency_items": []
+      },
+      "persistent_world_change": "Miners reopen the passage and a hidden playful wall drawing is revealed.",
+      "comedic_detail": "The supposed monster is an unusually heroic silhouette of a tea kettle.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.023",
+      "title": "The Drip Count Detective",
+      "region": "Crystal Deep",
+      "kind": "side",
+      "chapter": "Where Echoes Keep Records",
+      "npc_id": "almanac.npc.echo",
+      "hook": "An underground meter claims there were 400 raindrops in five seconds on a perfectly dry day.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.019"
+      ],
+      "recommended_player_min_minutes": 6,
+      "recommended_player_max_minutes": 14,
+      "learning_goal": "Signal processing, bounce, precision and false positives",
+      "required_machine_task": "Build a debounced drop counter with a reference reservoir.",
+      "valid_solution_families": [
+        "Use a mechanical baffle plus event debounce.",
+        "Use paired sound and optical detectors."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Watch a time window and distinguish real drips from rebound echoes.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_023"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_023",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a debounced drop counter with a reference reservoir.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_023",
+            "metric": "false_count_pct",
+            "comparison": "lte",
+            "target": 4.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_023"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Post a more honest rainfall tally in the cave museum.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_023"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Manual observation in a controlled interval counts as a valid solution.",
+      "rewards": {
+        "guild_reputation": 4,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.023",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "Museum displays an uncertainty range and a note about mistakes.",
+      "comedic_detail": "The old display is lovingly renamed Extremely Enthusiastic Rain.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.024",
+      "title": "The Choir of Stalactites",
+      "region": "Crystal Deep",
+      "kind": "side",
+      "chapter": "Where Echoes Keep Records",
+      "npc_id": "almanac.npc.doro",
+      "hook": "The cave produces a melody when wind passes through hollow stone pipes.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.019"
+      ],
+      "recommended_player_min_minutes": 6,
+      "recommended_player_max_minutes": 14,
+      "learning_goal": "Frequency, resonance and conservation",
+      "required_machine_task": "Construct a harmless adjustable resonance demonstrator separate from natural formations.",
+      "valid_solution_families": [
+        "Adjust the length of an artificial resonating tube.",
+        "Use tensioned strings to match the three target pitches."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Record pitch changes from fixed safe listening spots.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_024"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_024",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Construct a harmless adjustable resonance demonstrator separate from natural formations.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_024",
+            "metric": "pitch_match_error_hz",
+            "comparison": "lte",
+            "target": 8.0,
+            "unit": "Hz"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_024"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Play a three-note original public-domain-free musical motif for visitors.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_024"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "An accessible visual wavelength display provides the same scientific answer.",
+      "rewards": {
+        "guild_reputation": 4,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.024",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "A quiet educational sound gallery opens with a volume limiter.",
+      "comedic_detail": "The guide requests that no one attempt an encore from the ceiling.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.025",
+      "title": "The Garden That Learned to Listen",
+      "region": "Verdant Circuit",
+      "kind": "chapter",
+      "chapter": "The Garden of Maybe",
+      "npc_id": "almanac.npc.syl",
+      "hook": "The greenhouse closes its shutters at noon because it thinks the sun is a storm.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.022"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Feedback, sensor hysteresis and false alarms",
+      "required_machine_task": "Design a feedback controller with hysteresis and a manual override.",
+      "valid_solution_families": [
+        "Use a threshold-and-hysteresis controller.",
+        "Use a moving-average sensor with a fault fallback."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Log the light sensor and moisture sensor independently over simulated daylight.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_025"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_025",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Design a feedback controller with hysteresis and a manual override.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_025",
+            "metric": "shutter_error_rate_pct",
+            "comparison": "lte",
+            "target": 8.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_025"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Restore appropriate light to seedlings for a full simulated cycle.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_025"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "The caretaker can manually operate shutters until control is calibrated.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.025",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "Seedlings bloom and the garden opens a shaded route.",
+      "comedic_detail": "The greenhouse has written SUN SUSPICIOUS in its gardening diary.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.026",
+      "title": "The Midnight Pollinator",
+      "region": "Verdant Circuit",
+      "kind": "chapter",
+      "chapter": "The Garden of Maybe",
+      "npc_id": "almanac.npc.bee",
+      "hook": "The night orchid blooms but its mechanical pollinator visits the wrong flowers.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.025"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Robotics, route planning and ecological tradeoffs",
+      "required_machine_task": "Build a low-light navigation robot that avoids real creatures.",
+      "valid_solution_families": [
+        "Use passive markers and low-power navigation.",
+        "Use accurate odometry and a short measured path."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Observe the route and identify the temperature-triggered blooming window.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_026"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_026",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a low-light navigation robot that avoids real creatures.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_026",
+            "metric": "pollination_route_accuracy_pct",
+            "comparison": "gte",
+            "target": 92.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_026"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Complete a respectful pollination run without disturbing sleeping birds.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_026"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Caretaker-assisted hand pollination completes the story equally well.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.026",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "Night orchids bloom, attracting imaginary luminous insects in the game.",
+      "comedic_detail": "The mechanical bee refuses to work without a very small hat.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.027",
+      "title": "The Trees Debate Everything",
+      "region": "Verdant Circuit",
+      "kind": "chapter",
+      "chapter": "The Garden of Maybe",
+      "npc_id": "almanac.npc.syl",
+      "hook": "Two ancient talking trees disagree about which side of the grove needs irrigation.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.026"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Distribution, resource fairness and experimental design",
+      "required_machine_task": "Build a water-sharing gravity channel or timed drip network.",
+      "valid_solution_families": [
+        "Use linked shallow channels and equal reservoirs.",
+        "Use timed low-flow emitters with feedback."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Record soil conditions across two slope faces with independent samples.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_027"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_027",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a water-sharing gravity channel or timed drip network.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_027",
+            "metric": "water_distribution_variance_pct",
+            "comparison": "lte",
+            "target": 12.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_027"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Water both sides fairly and invite the trees to inspect the measurements.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_027"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Rainwater collection offers a low-cost seasonal solution.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.027",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "Both grove paths reopen and the trees stop interrupting birds.",
+      "comedic_detail": "The trees issue a joint statement: LEAVES WERE MISINTERPRETED.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.028",
+      "title": "The Moss Archive",
+      "region": "Verdant Circuit",
+      "kind": "chapter",
+      "chapter": "The Garden of Maybe",
+      "npc_id": "almanac.npc.bee",
+      "hook": "Living moss patterns on a stone wall seem to encode an old maintenance schedule.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.027"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Pattern recognition, data provenance and preservation",
+      "required_machine_task": "Build a noninvasive time-lapse station that respects the habitat.",
+      "valid_solution_families": [
+        "Use scheduled photos with a reference marker.",
+        "Use humidity readings plus manual sketch comparisons."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Record pattern changes across light and humidity conditions.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_028"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_028",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a noninvasive time-lapse station that respects the habitat.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_028",
+            "metric": "pattern_classification_pct",
+            "comparison": "gte",
+            "target": 88.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_028"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Decode the maintenance route and preserve the moss wall intact.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_028"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Optional textual clue ledger allows players avoiding photography to proceed.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.028",
+        "chapter_page": true,
+        "currency_items": []
+      },
+      "persistent_world_change": "The oldest Almanac maintenance map becomes available.",
+      "comedic_detail": "A moss sample is labeled SENIOR LIBRARIAN, NO QUESTIONS.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.029",
+      "title": "Botany's Worst Puns",
+      "region": "Verdant Circuit",
+      "kind": "side",
+      "chapter": "The Garden of Maybe",
+      "npc_id": "almanac.npc.syl",
+      "hook": "A gardening automaton tells puns so bad the compost turns over itself.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.025"
+      ],
+      "recommended_player_min_minutes": 6,
+      "recommended_player_max_minutes": 14,
+      "learning_goal": "Human-centered controls, autonomy and debounce",
+      "required_machine_task": "Rewire the automaton's visitor-trigger logic without silencing it entirely.",
+      "valid_solution_families": [
+        "Build a clear manual interrupt switch.",
+        "Use a short cooldown and proximity detector."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Observe the timing and frequency of pun events and their trigger sensor.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_029"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_029",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Rewire the automaton's visitor-trigger logic without silencing it entirely.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_029",
+            "metric": "false_trigger_pct",
+            "comparison": "lte",
+            "target": 6.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_029"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Restore a polite optional joke button that visitors can press.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_029"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Opt-out from jokes is a complete valid player choice.",
+      "rewards": {
+        "guild_reputation": 4,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.029",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "An optional PUNS ON/OFF setting appears in the greenhouse.",
+      "comedic_detail": "The automaton claims it is outstanding in its field.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.030",
+      "title": "The Rubber Duck Watershed",
+      "region": "Verdant Circuit",
+      "kind": "side",
+      "chapter": "The Garden of Maybe",
+      "npc_id": "almanac.npc.bee",
+      "hook": "A festival duck has escaped the fountain and is mapping the irrigation channels.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.025"
+      ],
+      "recommended_player_min_minutes": 6,
+      "recommended_player_max_minutes": 14,
+      "learning_goal": "Fluid flow, travel-time observation and stewardship",
+      "required_machine_task": "Construct a simple flow diverter and biodegradable checkpoint flags.",
+      "valid_solution_families": [
+        "Use floating markers to calibrate surface speed.",
+        "Use fixed markers and timed observations from the banks."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Trace a harmless floating marker through the wetland network.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_030"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_030",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Construct a simple flow diverter and biodegradable checkpoint flags.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_030",
+            "metric": "marker_arrival_error_s",
+            "comparison": "lte",
+            "target": 12.0,
+            "unit": "s"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_030"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Return the duck to the festival pond without blocking wildlife.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_030"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "The duck can be collected on foot for a less technical outcome.",
+      "rewards": {
+        "guild_reputation": 4,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.030",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "Wetland water routing becomes legible on the player map.",
+      "comedic_detail": "A tiny life jacket reads CERTIFIED AMATEUR HYDROLOGIST.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.031",
+      "title": "The Road That Runs Uphill",
+      "region": "Ember Frontier",
+      "kind": "chapter",
+      "chapter": "Forecast, Not Fate",
+      "npc_id": "almanac.npc.rex",
+      "hook": "A gravity-sled caravan reaches the canyon and insists the up-ramp is a personal insult.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.028"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Grade, traction and conservative engineering",
+      "required_machine_task": "Build a low-geared traction hauler or a fixed anchor winch.",
+      "valid_solution_families": [
+        "Tune a wide-tire hauler for slow grade climbing.",
+        "Build a secured stationary winch to move the cargo."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Survey grade, cargo distribution and wheel slip on two short test ramps.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_031"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_031",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a low-geared traction hauler or a fixed anchor winch.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_031",
+            "metric": "incline_completion_pct",
+            "comparison": "gte",
+            "target": 100.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_031"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Carry medicine and supplies up the route with the load intact.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_031"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Split loads and take the switchback trail with local assistance.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.031",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "The road gains regular caravan traffic and the desert trade route opens.",
+      "comedic_detail": "The sled's complaint form has one field: UP.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.032",
+      "title": "The Sandstorm Symphony",
+      "region": "Ember Frontier",
+      "kind": "chapter",
+      "chapter": "Forecast, Not Fate",
+      "npc_id": "almanac.npc.nari",
+      "hook": "The desert's warning towers all play different storm notes and cause confusion.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.031"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Environmental sensing, latency and accessible alerts",
+      "required_machine_task": "Build a shared low-power warning network with visual indicators.",
+      "valid_solution_families": [
+        "Use short-range relay beacons and sensor fusion.",
+        "Use a mechanical wind flag with visible lantern code."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Compare wind readings and sound/flash delay from safe shelter.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_032"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_032",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a shared low-power warning network with visual indicators.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_032",
+            "metric": "storm_warning_lead_s",
+            "comparison": "gte",
+            "target": 30.0,
+            "unit": "s"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_032"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Guide travelers to sheltered stations before the simulated gust arrives.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_032"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Shelter is available without chasing any storm for optional players.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.032",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "Warning towers synchronize and travelers gather safely.",
+      "comedic_detail": "The old towers' notes form an accidental terrible love song.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.033",
+      "title": "The Caravan of Unlikely Parts",
+      "region": "Ember Frontier",
+      "kind": "chapter",
+      "chapter": "Forecast, Not Fate",
+      "npc_id": "almanac.npc.rex",
+      "hook": "A merchant arrives with a wheel, a telescope, six spoons and a surprisingly confident blueprint.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.032"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Constraints, prototyping and appropriate reuse",
+      "required_machine_task": "Build an improvised machine from a limited salvage inventory.",
+      "valid_solution_families": [
+        "Construct a simple low-geared cart from salvage.",
+        "Build a careful hand-powered pulley sled."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Inspect each item's actual mechanical role and test compatibility.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_033"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_033",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build an improvised machine from a limited salvage inventory.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_033",
+            "metric": "cargo_delivered_kg",
+            "comparison": "gte",
+            "target": 40.0,
+            "unit": "kg"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_033"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Deliver a supply bundle to the border workshop.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_033"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "The trader lends a serviceable cart after a thoughtful failed attempt.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.033",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "The salvage fair begins and new original recipe blueprints appear.",
+      "comedic_detail": "One spoon is officially classified as structural optimism.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.034",
+      "title": "The Almanac Engine",
+      "region": "Ember Frontier",
+      "kind": "chapter",
+      "chapter": "Forecast, Not Fate",
+      "npc_id": "almanac.npc.astra",
+      "hook": "The famous book has predicted contradictory weather; the source is a failing calibration loom.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.033"
+      ],
+      "recommended_player_min_minutes": 12,
+      "recommended_player_max_minutes": 23,
+      "learning_goal": "Metrology, uncertainty, evidence and responsible prediction",
+      "required_machine_task": "Build a redundant calibration rig and an honest uncertainty display.",
+      "valid_solution_families": [
+        "Use a multi-sensor consensus rig and reject outliers.",
+        "Calibrate one trustworthy instrument at a time and publish conservative bounds."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Compare forecasts with independent sensors across all six regions.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_034"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_034",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Build a redundant calibration rig and an honest uncertainty display.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_034",
+            "metric": "forecast_calibration_error_pct",
+            "comparison": "lte",
+            "target": 10.0,
+            "unit": "percent"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_034"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Publish corrected predictions with ranges and preserve the original pages as history.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_034"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "If the model remains uncertain, a transparent manual warning still wins.",
+      "rewards": {
+        "guild_reputation": 12,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.034",
+        "chapter_page": true,
+        "currency_items": []
+      },
+      "persistent_world_change": "The world reacts: travel signs update, towns coordinate and players see uncertainty rather than prophecy.",
+      "comedic_detail": "The final page reads TOMORROW: PROBABLY TOMORROW, CONFIDENCE 99%.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.035",
+      "title": "A Cactus Named Torque",
+      "region": "Ember Frontier",
+      "kind": "side",
+      "chapter": "Forecast, Not Fate",
+      "npc_id": "almanac.npc.nari",
+      "hook": "A cactus has been fitted with a tiny brass gear and insists it is an engineer.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.031"
+      ],
+      "recommended_player_min_minutes": 6,
+      "recommended_player_max_minutes": 14,
+      "learning_goal": "Solar angles, conservation and thoughtful humor",
+      "required_machine_task": "Create a noninvasive shade vane nearby, leaving the cactus untouched.",
+      "valid_solution_families": [
+        "Build a small passive shadow-screen.",
+        "Build a timed folding shade with a visible manual override."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Observe how the makeshift wind spinner affects its shadow and moisture.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_035"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_035",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Create a noninvasive shade vane nearby, leaving the cactus untouched.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_035",
+            "metric": "shade_window_error_min",
+            "comparison": "lte",
+            "target": 15.0,
+            "unit": "min"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_035"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Protect a delicate dune flower during afternoon sun.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_035"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "Careful hand-placed shade cloth always remains valid.",
+      "rewards": {
+        "guild_reputation": 4,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.035",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "The flower blooms and the cactus receives an honorary guild pin.",
+      "comedic_detail": "Torque the cactus keeps asking for a promotion to senior prickly consultant.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.quest.036",
+      "title": "The World's Slowest Race",
+      "region": "Ember Frontier",
+      "kind": "side",
+      "chapter": "Forecast, Not Fate",
+      "npc_id": "almanac.npc.rex",
+      "hook": "The racetrack manager announces the championship will be won by the last safe arrival.",
+      "mystery_thread": "The Impossible Almanac tracks an unreliable instrument network; evidence eventually reveals why.",
+      "prerequisites": [
+        "almanac.quest.031"
+      ],
+      "recommended_player_min_minutes": 6,
+      "recommended_player_max_minutes": 14,
+      "learning_goal": "Control, stability, precision and multiple definitions of success",
+      "required_machine_task": "Design a slow stable rover with speed regulation and good braking.",
+      "valid_solution_families": [
+        "Use low gearing and precise throttle control.",
+        "Use a stability-first chassis with gentle automatic braking."
+      ],
+      "stages": [
+        {
+          "stage_id": "observe",
+          "title": "Investigate",
+          "objective": "Inspect course hazards and understand the strange rules without exploiting timer bugs.",
+          "event": {
+            "type": "site_examined",
+            "source": "world_interaction",
+            "tag": "site_036"
+          },
+          "feedback": "Record what you observed; claims need evidence."
+        },
+        {
+          "stage_id": "predict",
+          "title": "State a prediction",
+          "objective": "Write your own prediction and a reason before testing.",
+          "event": {
+            "type": "hypothesis_saved",
+            "source": "journal",
+            "tag": "hypothesis_036",
+            "min_chars": 12
+          },
+          "feedback": "Your prediction is a starting point, not a grade."
+        },
+        {
+          "stage_id": "test",
+          "title": "Build and measure",
+          "objective": "Design a slow stable rover with speed regulation and good braking.",
+          "event": {
+            "type": "trial_recorded",
+            "source": "simulation",
+            "tag": "trial_036",
+            "metric": "smooth_run_score",
+            "comparison": "gte",
+            "target": 85.0,
+            "unit": "game-score"
+          },
+          "alternative_event": {
+            "type": "alternate_solution_verified",
+            "source": "world_objective",
+            "tag": "alternative_036"
+          },
+          "feedback": "Record the raw measurement and what you changed."
+        },
+        {
+          "stage_id": "deploy",
+          "title": "Use the invention",
+          "objective": "Finish all three control stations safely without stopping the clock.",
+          "event": {
+            "type": "world_action_verified",
+            "source": "world_objective",
+            "tag": "world_036"
+          },
+          "feedback": "The world changes after a verified interaction."
+        }
+      ],
+      "failure_forward": "A walking pace adaptive route is available for accessibility.",
+      "rewards": {
+        "guild_reputation": 4,
+        "original_cosmetic_blueprint": "almanac.reward.blueprint.036",
+        "chapter_page": false,
+        "currency_items": []
+      },
+      "persistent_world_change": "A ridiculous snail-shaped trophy appears on the podium.",
+      "comedic_detail": "The winning crowd cheers in slow motion for no technical reason.",
+      "accessibility": "Untimed learning; authored lower-mobility alternative; visible subtitles for audio.",
+      "content_note": "All numerical target values are GAME DESIGN THRESHOLDS; verify and tune in Godot gameplay, not real-world ratings.",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    }
+  ]
+}

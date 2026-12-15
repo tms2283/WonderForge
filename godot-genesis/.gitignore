@@ -3,6 +3,8 @@
 *.log
 .DS_Store
 *.import
+*.uid
+assets/models/*_WF_*.png
 builds/
 dist/
 *.exe

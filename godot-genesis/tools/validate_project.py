@@ -62,6 +62,21 @@ def check_original_assets():
     require((ROOT/'scripts/trial_course.gd').is_file(),'Playable proving-ground source missing')
     return len(manifest['assets'])
 
+def check_hero_props():
+    from hashlib import sha256
+    hp_path = ROOT/'assets/models/hero_props_manifest.json'
+    require(hp_path.is_file(), 'Missing hero_props_manifest.json')
+    manifest = json.loads(hp_path.read_text())
+    require(len(manifest['assets']) >= 6, 'Expected at least 6 hero prop GLB tiers')
+    for row in manifest['assets']:
+        path = ROOT/'assets/models'/f"{row['asset']}.glb"
+        require(path.is_file(), 'Missing hero prop 3D model ' + str(path))
+        data = path.read_bytes()
+        require(data[:4] == b'glTF', 'Invalid binary GLB header: ' + path.name)
+        require(sha256(data).hexdigest() == row['sha256'], 'Hero prop checksums differ: ' + path.name)
+        require(row['triangles'] >= 1000 and row['bytes'] < 2_000_000, 'Invalid hero prop LOD budget ' + path.name)
+    return len(manifest['assets'])
+
 def check_quality():
     s=(ROOT/'scripts/quality_profiles.gd').read_text()
     for mode in ['explorer','creator','ultra']:
@@ -80,9 +95,9 @@ def check_docs():
 def main():
     script_count=check_scenes_and_scripts()
     part_count,quest_count=check_catalog()
-    check_quality();check_docs();model_count=check_original_assets()
+    check_quality();check_docs();model_count=check_original_assets();hero_count=check_hero_props()
     print(f'PASS static source contracts | GDScript files: {script_count}, part specs: {part_count}, quest briefs: {quest_count}')
-    print(f'Original geometry with sha256 integrity: {model_count} GLB tiers')
+    print(f'Original geometry with sha256 integrity: {model_count} primary GLB tiers + {hero_count} hero prop GLB tiers')
     print('NOTICE: Static checks do not verify Godot playability, rendered art quality or Pi certification')
 
 if __name__=='__main__':

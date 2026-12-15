@@ -1,0 +1,1306 @@
+{
+  "schema": "wonderforge.expansion.parts.v1",
+  "status": "CONTENT_SPEC_ONLY_NOT_RUNTIME_CONNECTED",
+  "units": {
+    "length": "m",
+    "mass": "kg"
+  },
+  "parts": [
+    {
+      "id": "almanac.part.01",
+      "name": "Calibration Tripod",
+      "category": "sensor",
+      "resource": "alloy",
+      "cost_units": 1,
+      "mass_kg": 3.8,
+      "dimensions_m": [
+        0.6,
+        1.1,
+        0.6
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            -0.3
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            0.3
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Holds three independent sensor fixtures on a fixed surveyed baseline.",
+      "physics_caveat": "No precision claim without real calibration.",
+      "humorous_detail": "Has a folding foot labeled MOSTLY LEVEL.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.02",
+      "name": "Angle Surveyor",
+      "category": "sensor",
+      "resource": "copper",
+      "cost_units": 1,
+      "mass_kg": 1.4,
+      "dimensions_m": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            -0.2
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            0.2
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Reads the rotation of a placed reference arm in game degrees.",
+      "physics_caveat": "Not a real optical instrument.",
+      "humorous_detail": "Its factory sticker says ASK AGAIN LATER.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.03",
+      "name": "Acoustic Reflector",
+      "category": "acoustic",
+      "resource": "alloy",
+      "cost_units": 2.4,
+      "mass_kg": 12.0,
+      "dimensions_m": [
+        1.4,
+        1.8,
+        0.2
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            -0.1
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            0.1
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Reorients simulated echo rays without blasting loud sound.",
+      "physics_caveat": "Simplified time-of-flight model only.",
+      "humorous_detail": "Plays a tiny polite boing if hit.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.04",
+      "name": "Echo Pinger",
+      "category": "acoustic",
+      "resource": "copper",
+      "cost_units": 1,
+      "mass_kg": 2.3,
+      "dimensions_m": [
+        0.3,
+        0.4,
+        0.3
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            -0.15
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            0.15
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Emits bounded game echo pulses for triangulation puzzles.",
+      "physics_caveat": "No real ultrasonic sensor advice.",
+      "humorous_detail": "Has a mute button shaped like a whisper.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.05",
+      "name": "Counterweight Basket",
+      "category": "motion",
+      "resource": "stone",
+      "cost_units": 9.0,
+      "mass_kg": 45.0,
+      "dimensions_m": [
+        0.8,
+        1.0,
+        0.8
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "rope",
+          "position_m": [
+            0,
+            0,
+            -0.4
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "rope",
+          "position_m": [
+            0,
+            0,
+            0.4
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Accepts controllable cargo mass in the game lift solver.",
+      "physics_caveat": "Requires attachment and failure-safe physics verification.",
+      "humorous_detail": "Stamped HANDLE WITH GRAVITY.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.06",
+      "name": "Friction Clutch",
+      "category": "motion",
+      "resource": "alloy",
+      "cost_units": 1.2,
+      "mass_kg": 5.8,
+      "dimensions_m": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "axle",
+          "position_m": [
+            0,
+            0,
+            -0.2
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "axle",
+          "position_m": [
+            0,
+            0,
+            0.2
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Limits transmission coupling and gives a visible slip gauge.",
+      "physics_caveat": "Not a real industrial torque rating.",
+      "humorous_detail": "A caution label reads EXPECT OPINIONS.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.07",
+      "name": "Passive Wind Vane",
+      "category": "weather",
+      "resource": "timber",
+      "cost_units": 1,
+      "mass_kg": 1.8,
+      "dimensions_m": [
+        0.5,
+        1.4,
+        0.5
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            -0.25
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            0.25
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Tracks the dominant wind vector in a simplified sampling window.",
+      "physics_caveat": "Cannot foretell storms.",
+      "humorous_detail": "Always points toward pastry when broken.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.08",
+      "name": "Wind Log Module",
+      "category": "weather",
+      "resource": "copper",
+      "cost_units": 1,
+      "mass_kg": 0.7,
+      "dimensions_m": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            -0.15
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            0.15
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Stores a bounded history of gust readings.",
+      "physics_caveat": "Only a small in-memory circular buffer on Pi.",
+      "humorous_detail": "Its first log is PHEW.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.09",
+      "name": "Hysteresis Controller",
+      "category": "control",
+      "resource": "copper",
+      "cost_units": 1,
+      "mass_kg": 0.9,
+      "dimensions_m": [
+        0.3,
+        0.2,
+        0.3
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            -0.15
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            0.15
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Offers two thresholds and an explicit manual override for sensors.",
+      "physics_caveat": "Sandbox control logic; no real equipment control.",
+      "humorous_detail": "Contains a switch labeled PANIC? NO.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.10",
+      "name": "Debounce Gate",
+      "category": "control",
+      "resource": "copper",
+      "cost_units": 1,
+      "mass_kg": 0.4,
+      "dimensions_m": [
+        0.3,
+        0.2,
+        0.3
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            -0.15
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            0.15
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Suppresses repeated simulated count pulses inside a chosen time window.",
+      "physics_caveat": "False positives still possible.",
+      "humorous_detail": "Claims to be a professional bouncer.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.11",
+      "name": "Two-Sensor Comparator",
+      "category": "control",
+      "resource": "copper",
+      "cost_units": 1,
+      "mass_kg": 1.1,
+      "dimensions_m": [
+        0.4,
+        0.3,
+        0.4
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            -0.2
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            0.2
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Highlights disagreement instead of silently picking a winner.",
+      "physics_caveat": "Does not classify health or safety conditions.",
+      "humorous_detail": "Painted with two eyebrows.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.12",
+      "name": "Emergency Manual Override",
+      "category": "control",
+      "resource": "alloy",
+      "cost_units": 1,
+      "mass_kg": 1.6,
+      "dimensions_m": [
+        0.4,
+        0.6,
+        0.3
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            -0.15
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            0.15
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Requires explicit player interaction to bypass an automated control.",
+      "physics_caveat": "Never auto-activates powered hazards.",
+      "humorous_detail": "Has an accessible large yellow handle.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.13",
+      "name": "Damping Cartridge",
+      "category": "motion",
+      "resource": "alloy",
+      "cost_units": 1.7,
+      "mass_kg": 8.5,
+      "dimensions_m": [
+        0.4,
+        0.8,
+        0.4
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "slider",
+          "position_m": [
+            0,
+            0,
+            -0.2
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "slider",
+          "position_m": [
+            0,
+            0,
+            0.2
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Tunes game oscillation decay on carts or suspended platforms.",
+      "physics_caveat": "Gameplay damping not a verified shock absorber.",
+      "humorous_detail": "Includes a label LESS DRAMA.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.14",
+      "name": "Soft Cargo Cradle",
+      "category": "cargo",
+      "resource": "timber",
+      "cost_units": 2.8,
+      "mass_kg": 14.0,
+      "dimensions_m": [
+        1.2,
+        0.5,
+        1.0
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            -0.5
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            0.5
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Reduces cargo vibration in game testing at a trade-off in mass.",
+      "physics_caveat": "Must still be properly restrained in gameplay.",
+      "humorous_detail": "A blanket reads FRAGILE EGO.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.15",
+      "name": "Safe Flow Diverter",
+      "category": "water",
+      "resource": "timber",
+      "cost_units": 1.4,
+      "mass_kg": 7.0,
+      "dimensions_m": [
+        1.0,
+        0.3,
+        0.8
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            -0.4
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            0.4
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Routes small fictional water flow between paths and preserves habitat zones.",
+      "physics_caveat": "No real flood-control rating.",
+      "humorous_detail": "Contains a tiny rubber duck glyph.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.16",
+      "name": "Level Float",
+      "category": "water",
+      "resource": "copper",
+      "cost_units": 1,
+      "mass_kg": 1.2,
+      "dimensions_m": [
+        0.3,
+        0.7,
+        0.3
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "slider",
+          "position_m": [
+            0,
+            0,
+            -0.15
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "slider",
+          "position_m": [
+            0,
+            0,
+            0.15
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Creates noisy game-level telemetry used in sensor comparison.",
+      "physics_caveat": "No potable water/hardware advice.",
+      "humorous_detail": "Insists it is having an uplifting day.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.17",
+      "name": "Solar Shade Sail",
+      "category": "environment",
+      "resource": "cloth",
+      "cost_units": 1,
+      "mass_kg": 3.0,
+      "dimensions_m": [
+        2.0,
+        0.2,
+        2.0
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "rope",
+          "position_m": [
+            0,
+            0,
+            -1.0
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "rope",
+          "position_m": [
+            0,
+            0,
+            1.0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Adjustable shade for heat-sensitive flora without harvesting it.",
+      "physics_caveat": "Simulated sun angle, not fabric safety cert.",
+      "humorous_detail": "One corner bears an embroidered cactus.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.18",
+      "name": "Wildlife-Safe Marker",
+      "category": "environment",
+      "resource": "timber",
+      "cost_units": 1,
+      "mass_kg": 0.3,
+      "dimensions_m": [
+        0.3,
+        0.7,
+        0.3
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            -0.15
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            0.15
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Low-intensity visual reference for robot paths near wildlife.",
+      "physics_caveat": "Must not disturb animals with light/audio.",
+      "humorous_detail": "Stamped SMALL BUT SIGNIFICANT.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.19",
+      "name": "Low-Ratio Gearbox",
+      "category": "vehicle",
+      "resource": "alloy",
+      "cost_units": 4.8,
+      "mass_kg": 24.0,
+      "dimensions_m": [
+        0.7,
+        0.6,
+        0.7
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "axle",
+          "position_m": [
+            0,
+            0,
+            -0.35
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "axle",
+          "position_m": [
+            0,
+            0,
+            0.35
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Provides slow high-torque gameplay configuration for hill missions.",
+      "physics_caveat": "Torque curves must be measured in engine.",
+      "humorous_detail": "The gear teeth are labeled VERY DETERMINED.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.20",
+      "name": "Stability Telemetry Mast",
+      "category": "sensor",
+      "resource": "copper",
+      "cost_units": 1,
+      "mass_kg": 3.5,
+      "dimensions_m": [
+        0.4,
+        1.5,
+        0.4
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            -0.2
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            0.2
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Displays real in-engine acceleration/tilt if wired to physics samples.",
+      "physics_caveat": "Readings are game observations.",
+      "humorous_detail": "Has a pennant saying OPTIMISM OPTIONAL.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.21",
+      "name": "Accessible Signal Lantern",
+      "category": "signal",
+      "resource": "glass",
+      "cost_units": 1,
+      "mass_kg": 2.6,
+      "dimensions_m": [
+        0.4,
+        0.7,
+        0.4
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            -0.2
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            0.2
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Shows clear low-frequency visual warning pattern as an audio alternative.",
+      "physics_caveat": "Configurable flashing limit; avoid seizure triggers.",
+      "humorous_detail": "The lantern calls itself highly visible.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.22",
+      "name": "Rotating Mirror Array",
+      "category": "optics",
+      "resource": "glass",
+      "cost_units": 1.6,
+      "mass_kg": 8.0,
+      "dimensions_m": [
+        1.1,
+        1.2,
+        0.3
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "hinge",
+          "position_m": [
+            0,
+            0,
+            -0.15
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "hinge",
+          "position_m": [
+            0,
+            0,
+            0.15
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Re-aims simulated sightline rays in fog and cave puzzles.",
+      "physics_caveat": "Game light model cannot certify real navigation.",
+      "humorous_detail": "Mirror frame includes a tiny moustache outline.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.23",
+      "name": "Salvage Separator",
+      "category": "sorting",
+      "resource": "alloy",
+      "cost_units": 3.6,
+      "mass_kg": 18.0,
+      "dimensions_m": [
+        1.4,
+        1.0,
+        1.0
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            -0.5
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "stud",
+          "position_m": [
+            0,
+            0,
+            0.5
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Sorts ferrous and nonferrous simulated items via safe abstract materials.",
+      "physics_caveat": "No real magnet risk statement.",
+      "humorous_detail": "The reject bin is named HMM.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.part.24",
+      "name": "Slow-Speed Governor",
+      "category": "control",
+      "resource": "copper",
+      "cost_units": 1,
+      "mass_kg": 2.0,
+      "dimensions_m": [
+        0.6,
+        0.4,
+        0.5
+      ],
+      "center_of_mass_local_m": [
+        0,
+        0,
+        0
+      ],
+      "sockets": [
+        {
+          "id": "A",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            -0.25
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "B",
+          "family": "electric_low",
+          "position_m": [
+            0,
+            0,
+            0.25
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "mechanic_intent": "Regulates fictional vehicle velocity with brake assist.",
+      "physics_caveat": "Cannot substitute for a real vehicle controller.",
+      "humorous_detail": "Its dial ends at RELAX.",
+      "modeled_behavior": "PROPOSED_NEEDS_ENGINE_PHYSICS_TEST",
+      "license": "original-design-target",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    }
+  ]
+}

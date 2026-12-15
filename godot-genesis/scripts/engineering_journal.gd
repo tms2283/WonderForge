@@ -4,20 +4,59 @@ class_name GenesisEngineeringJournal
 # No claims of structural accuracy. Every trial record is observed game telemetry.
 const SAVE_FILE := "user://genesis_engineering_journal_v1.json"
 const SCHEMA := "wonderforge.genesis.journal.v1"
+const NOTE_SCHEMA := "wonderforge.genesis.field-note.v1"
 const MAX_HISTORY := 50
 var records: Array[Dictionary] = []
+var field_notes: Array[Dictionary] = []
 
 func load_records() -> void:
 	records.clear()
+	field_notes.clear()
 	if not FileAccess.file_exists(SAVE_FILE): return
-	var json: Variant = JSON.parse_string(FileAccess.get_file_as_string(SAVE_FILE))
+	var raw := FileAccess.get_file_as_string(SAVE_FILE)
+	var parser := JSON.new()
+	if parser.parse(raw) != OK: return
+	var json: Variant = parser.data
 	if not (json is Dictionary) or str(json.get("schema","")) != SCHEMA: return
 	var items: Variant = json.get("trials",[])
-	if not (items is Array): return
-	for record in items:
-		if valid_record(record):
-			records.append(record.duplicate(true))
-			if records.size()>=MAX_HISTORY: break
+	if items is Array:
+		for record in items:
+			if valid_record(record):
+				records.append(record.duplicate(true))
+				if records.size()>=MAX_HISTORY: break
+	var notes: Variant = json.get("field_notes", [])
+	if notes is Array:
+		for note in notes:
+			if valid_field_note(note):
+				field_notes.append(note.duplicate(true))
+				if field_notes.size() >= MAX_HISTORY: break
+
+func valid_field_note(note: Variant) -> bool:
+	if not (note is Dictionary): return false
+	if str(note.get("schema", "")) != NOTE_SCHEMA: return false
+	var kind := str(note.get("kind", ""))
+	if kind.is_empty() or kind.length() > 40: return false
+	var summary := str(note.get("summary", ""))
+	if summary.is_empty() or summary.length() > 320: return false
+	var hyp: Variant = note.get("hypothesis", "")
+	if not (hyp is String) or str(hyp).length() > 220: return false
+	return true
+
+func add_field_note(kind: String, summary: String, hypothesis: String = "", passed: bool = true, metrics: Dictionary = {}) -> bool:
+	var note := {
+		"schema": NOTE_SCHEMA,
+		"kind": kind.left(40),
+		"summary": summary.left(320),
+		"hypothesis": hypothesis.left(220),
+		"passed": passed,
+		"metrics": metrics.duplicate(true),
+	}
+	if not valid_field_note(note):
+		return false
+	field_notes.push_front(note)
+	if field_notes.size() > MAX_HISTORY:
+		field_notes.resize(MAX_HISTORY)
+	return write_records()
 
 func valid_record(record: Variant) -> bool:
 	if not (record is Dictionary): return false
@@ -38,11 +77,22 @@ func add_result(value: Dictionary) -> bool:
 	return write_records()
 
 func write_records() -> bool:
-	var payload := {"schema":SCHEMA,"trials":records}
-	var target := FileAccess.open(SAVE_FILE,FileAccess.WRITE)
+	var payload := {"schema":SCHEMA,"trials":records,"field_notes":field_notes}
+	var text := JSON.stringify(payload,"  ")
+	var staging := SAVE_FILE + ".tmp"
+	var target := FileAccess.open(staging, FileAccess.WRITE)
 	if target == null: return false
-	target.store_string(JSON.stringify(payload,"  "))
+	target.store_string(text)
+	target.flush()
+	var err := target.get_error()
 	target.close()
+	var staging_abs := ProjectSettings.globalize_path(staging)
+	if err != OK:
+		DirAccess.remove_absolute(staging_abs)
+		return false
+	if DirAccess.rename_absolute(staging_abs, ProjectSettings.globalize_path(SAVE_FILE)) != OK:
+		DirAccess.remove_absolute(staging_abs)
+		return false
 	return true
 
 func latest() -> Dictionary:

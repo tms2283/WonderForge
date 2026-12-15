@@ -1,0 +1,244 @@
+{
+  "schema": "wonderforge.expansion.npcs.v1",
+  "status": "CONTENT_SPEC_ONLY_NOT_RUNTIME_CONNECTED",
+  "npcs": [
+    {
+      "id": "almanac.npc.mira",
+      "name": "Mira Cross",
+      "region": "Founders Valley",
+      "role": "patient civil engineer and bridge steward",
+      "voice_direction": "measured compassion",
+      "dialogue": {
+        "greeting": "A bridge is a promise with paperwork.",
+        "subtle_hint": "Could we compare the same cart load twice?",
+        "completion": "You fixed the crossing. I can stop apologizing to the wheelbarrows."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.toma",
+      "name": "Toma Crank",
+      "region": "Founders Valley",
+      "role": "friendly millwright and reluctant performer",
+      "voice_direction": "practical joy",
+      "dialogue": {
+        "greeting": "The mill responds better to wind than applause.",
+        "subtle_hint": "What changes when you face the rotor into the wind?",
+        "completion": "Look at that. The loaves and the data are both rising."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.rivet",
+      "name": "Admiral Rivet",
+      "region": "Founders Valley",
+      "role": "self-appointed mechanical pigeon courier",
+      "voice_direction": "grandiose bird",
+      "dialogue": {
+        "greeting": "I am Admiral Rivet, decorated for punctuality.",
+        "subtle_hint": "Test the shock index. Not all bumps are equally heroic.",
+        "completion": "Delivery complete. I request a medal made of crumbs."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.luma",
+      "name": "Luma Glass",
+      "region": "Founders Valley",
+      "role": "quiet lighthouse keeper and optics expert",
+      "voice_direction": "gentle precision",
+      "dialogue": {
+        "greeting": "Fog is not persuaded by brighter shouting.",
+        "subtle_hint": "Could a different viewing angle improve the marker?",
+        "completion": "We can see our way home now."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.biscuit",
+      "name": "Biscuit 7",
+      "region": "Founders Valley",
+      "role": "pet-sized repair automaton who collects odd washers",
+      "voice_direction": "earnest comic robot",
+      "dialogue": {
+        "greeting": "Bip. I have discovered another very important screw.",
+        "subtle_hint": "Start with the belt flap. And possibly a snack.",
+        "completion": "I filed the lost sock under Adventure."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.elio",
+      "name": "Elio Winch",
+      "region": "Sky Citadels",
+      "role": "older cable mechanic who remembers every lift",
+      "voice_direction": "dry humor",
+      "dialogue": {
+        "greeting": "You cannot hurry a counterweight by scolding it.",
+        "subtle_hint": "Try the same load with a shorter stroke.",
+        "completion": "She is moving again. Pension withdrawn."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.fenn",
+      "name": "Fenn Cloud",
+      "region": "Sky Citadels",
+      "role": "witty field meteorologist with a skeptical notebook",
+      "voice_direction": "gentle skepticism",
+      "dialogue": {
+        "greeting": "The wind is real. My map of it is not a promise.",
+        "subtle_hint": "Which reading could be misaligned?",
+        "completion": "A better forecast is not the one that is most certain."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.astra",
+      "name": "Astra Vey",
+      "region": "Sky Citadels",
+      "role": "observatory archivist carrying ancient prediction pages",
+      "voice_direction": "scholarly curiosity",
+      "dialogue": {
+        "greeting": "Stars make wonderful reference points. They do not sign contracts.",
+        "subtle_hint": "Compare bearings against a surveyed landmark.",
+        "completion": "Our map is now a map, not a rumor."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.pebble",
+      "name": "Pebble",
+      "region": "Sky Citadels",
+      "role": "small orchard rescue drone that believes it is a bird",
+      "voice_direction": "perceptive drone",
+      "dialogue": {
+        "greeting": "Whirr chirp. I am a very unusual sparrow.",
+        "subtle_hint": "Can we damp the swing without increasing tension?",
+        "completion": "The apples are saved! I mean, the people."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.gearhart",
+      "name": "Gearhart Vale",
+      "region": "Copperwild",
+      "role": "retired watchmaker and worksite safety advocate",
+      "voice_direction": "venerable craftsman",
+      "dialogue": {
+        "greeting": "Every machine has an opinion. Only some have instruments.",
+        "subtle_hint": "Where is your independent reference measurement?",
+        "completion": "At last, a bell that tells the truth."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.pip",
+      "name": "Pip Copper",
+      "region": "Copperwild",
+      "role": "inventor of 37 unreliable office machines",
+      "voice_direction": "lovable chaotic inventor",
+      "dialogue": {
+        "greeting": "An elegant mechanism can still be spectacularly wrong.",
+        "subtle_hint": "Does the sensor count what happened or what it expected?",
+        "completion": "Great, the printer is now only moderately arrogant."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.echo",
+      "name": "Professor Echo",
+      "region": "Crystal Deep",
+      "role": "cartographer who talks softly to caves",
+      "voice_direction": "dry whisper",
+      "dialogue": {
+        "greeting": "A cave is never silent. It is just waiting to answer.",
+        "subtle_hint": "Two observations establish a line; a third checks it.",
+        "completion": "The echo had an address after all."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.doro",
+      "name": "Doro Slate",
+      "region": "Crystal Deep",
+      "role": "mine safety engineer and rail guide",
+      "voice_direction": "steady practical guide",
+      "dialogue": {
+        "greeting": "The mountain is older than our clever ideas.",
+        "subtle_hint": "Start with the smaller load and a safe exit.",
+        "completion": "Well done. The mine now works for us, not against us."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.syl",
+      "name": "Syl Fern",
+      "region": "Verdant Circuit",
+      "role": "gardener who keeps sensor logs like poetry",
+      "voice_direction": "calm scientific gardener",
+      "dialogue": {
+        "greeting": "The seedlings will forgive an imperfect model.",
+        "subtle_hint": "Check another sensor before adjusting the shutters.",
+        "completion": "Now the plants can write their own sunshine diary."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.bee",
+      "name": "BEE-3",
+      "region": "Verdant Circuit",
+      "role": "delightful mechanical pollinator with limited battery",
+      "voice_direction": "tiny robotics wit",
+      "dialogue": {
+        "greeting": "HELLO. I AM NOT A BEE. BUZZ.",
+        "subtle_hint": "Please remove one obstacle and recheck the path.",
+        "completion": "Pollination successful. I deserve a tiny hat."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.rex",
+      "name": "Rex Cartwright",
+      "region": "Ember Frontier",
+      "role": "caravan maker specializing in second attempts",
+      "voice_direction": "hardy generous leader",
+      "dialogue": {
+        "greeting": "A good design gets there. A great design gets home.",
+        "subtle_hint": "Which load can we remove without losing what matters?",
+        "completion": "She climbed it! The road has been thoroughly reasoned with."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.npc.nari",
+      "name": "Nari Sands",
+      "region": "Ember Frontier",
+      "role": "storm shelter engineer and desert storyteller",
+      "voice_direction": "wise grounded humor",
+      "dialogue": {
+        "greeting": "The canyon likes boldness. The weather prefers caution.",
+        "subtle_hint": "Would two independent warning signals agree?",
+        "completion": "Safe and early. That is my favorite kind of heroism."
+      },
+      "discovery_behavior": "approach with a world-visible reaction; no forced interruption",
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema": "wonderforge.expansion.honors.v1",
+  "status": "CONTENT_SPEC_ONLY_NOT_RUNTIME_CONNECTED",
+  "honors": [
+    {
+      "id": "almanac.honor.first_question",
+      "title": "A Better Question",
+      "earned_by": "Write one valid hypothesis before a controlled test.",
+      "verification_tag": "maker_journal_predicted_before_test",
+      "reward_class": "journal-only",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.two_solutions",
+      "title": "Two Roads Forward",
+      "earned_by": "Demonstrate two different valid solutions to the same authored task.",
+      "verification_tag": "two_solution_families_verified",
+      "reward_class": "cosmetic",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.bridge_builder",
+      "title": "Promises Kept",
+      "earned_by": "Repair the Valley bridge and verify a cart crossing.",
+      "verification_tag": "almanac.world.001",
+      "reward_class": "cosmetic",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.oven_hero",
+      "title": "Warm Bread, Cool Head",
+      "earned_by": "Power the Festival Windmill and bakery through an actual trial.",
+      "verification_tag": "almanac.world.002",
+      "reward_class": "cosmetic",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.delicate_courier",
+      "title": "Handle With Curiosity",
+      "earned_by": "Transport a fragile crate using measured shock reduction.",
+      "verification_tag": "almanac.world.003",
+      "reward_class": "cosmetic",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.steady_hand",
+      "title": "Slow Is a Superpower",
+      "earned_by": "Finish a time-tracked slow rover event with a stability score above threshold.",
+      "verification_tag": "almanac.challenge.ember_slow_race",
+      "reward_class": "cosmetic",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.many_revisions",
+      "title": "Prototype No. 7",
+      "earned_by": "Record seven personally initiated tests without erasing earlier attempts.",
+      "verification_tag": "journal_seven_trials",
+      "reward_class": "museum-sticker",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.model_disagrees",
+      "title": "Respect the Error Bar",
+      "earned_by": "Publish a forecast that explicitly reports uncertainty.",
+      "verification_tag": "almanac.world.034",
+      "reward_class": "cosmetic",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.safety_route",
+      "title": "The Thoughtful Route",
+      "earned_by": "Complete an alternate path that protects wildlife or people.",
+      "verification_tag": "verified_nonharm_alternative",
+      "reward_class": "cosmetic",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.quiet_inventor",
+      "title": "Quiet Genius",
+      "earned_by": "Complete an audio-accessible task using captions and visual controls.",
+      "verification_tag": "accessible_visual_route_completed",
+      "reward_class": "cosmetic",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.rescue_drones",
+      "title": "Sky Orchard Steward",
+      "earned_by": "Recover orchard drones without frightening wildlife.",
+      "verification_tag": "almanac.world.010",
+      "reward_class": "cosmetic",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.clockwork_harmony",
+      "title": "Clockwork Harmony",
+      "earned_by": "Synchronize the city by a reproducible reference test.",
+      "verification_tag": "almanac.world.013",
+      "reward_class": "cosmetic",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.cave_detective",
+      "title": "Polite Echo",
+      "earned_by": "Map a hidden chamber with triangulation evidence.",
+      "verification_tag": "almanac.world.019",
+      "reward_class": "cosmetic",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.greenhouse_friend",
+      "title": "Garden Listener",
+      "earned_by": "Fix the shutter feedback without removing its manual override.",
+      "verification_tag": "almanac.world.025",
+      "reward_class": "cosmetic",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.repair_not_replace",
+      "title": "Fixer, Not a Thrower",
+      "earned_by": "Repair a used part and retest it rather than crafting a replacement.",
+      "verification_tag": "repair_reused_tested_part",
+      "reward_class": "cosmetic",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.curious_failure",
+      "title": "A Glorious First Attempt",
+      "earned_by": "Voluntarily display a failed experiment and its learning note in the museum.",
+      "verification_tag": "museum_consent_failure_display",
+      "reward_class": "museum-plaque",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.friendship_forever",
+      "title": "Design Relay",
+      "earned_by": "Deliberately share and improve a sanitized blueprint snapshot locally.",
+      "verification_tag": "consented_team_forge_snapshot_comparison",
+      "reward_class": "cosmetic",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    },
+    {
+      "id": "almanac.honor.no_jokes",
+      "title": "Quiet Please",
+      "earned_by": "Choose a reduced-chatter option and enjoy the world your way.",
+      "verification_tag": "player_requested_quiet_humor",
+      "reward_class": "setting-only",
+      "competitive_leaderboard_required": false,
+      "repeat_grants_allowed": false,
+      "implementation_status": "CONTENT_SPEC_NOT_RUNTIME_CONNECTED"
+    }
+  ]
+}

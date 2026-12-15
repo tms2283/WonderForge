@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "errors": [],
+  "counts": {
+    "quests": 36,
+    "npcs": 17,
+    "parts": 24,
+    "secrets": 36,
+    "ambient_encounters": 30,
+    "regions": 6,
+    "system_features": 12,
+    "replay_challenges": 12,
+    "honors": 18,
+    "experiment_profiles": 36
+  }
+}

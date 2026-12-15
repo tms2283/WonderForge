@@ -1,0 +1,329 @@
+WONDERFORGE: THE IMPOSSIBLE ALMANAC — CONTRACT PREVIEW (NOT GODOT GAMEPLAY)
+
+The Bridge That Apologized — Founders Valley
+  The village bridge has installed a polite warning bell and refuses to support loaded carts.
+  observe: advanced | Inspect the bent midspan and compare the unloaded and loaded survey marks.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a cross-braced bridge segment or reinforce the old one.
+   deploy: completed | Escort a loaded supply cart across the repaired crossing.
+  World: Daily villagers and delivery carts actually resume crossing; an old shortcut opens.
+  Joke: The bridge says sorry every time the player jumps on it.
+
+The Windmill With Stage Fright — Founders Valley
+  The Festival Windmill spins beautifully until someone watches; the bakehouse is cold.
+  observe: advanced | Examine the yaw vane, bearing temperature model and wind direction flags.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Align a rotor and transmission so the flour mill operates in varying gusts.
+   deploy: completed | Deliver a working batch of festival bread to the town square.
+  World: The baker's ovens warm and the festival music gains a percussion layer.
+  Joke: A dramatic gust makes the windmill bow to imaginary applause.
+
+The Express Delivery of Absolutely Nothing — Founders Valley
+  A courier asks you to deliver a sealed crate that is apparently empty but extremely fragile.
+  observe: advanced | Compare crate scale readings before and after a short vibration test.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Tune a sprung cargo rover for a delicate trip over cobbles and ramps.
+   deploy: completed | Deliver the crate intact to the inventor's archive and reveal its paper blueprint.
+  World: The archive gains the first Almanac page and a blueprint comparison table.
+  Joke: The crate contains a diagram of a box labeled THIS SIDE UP, upside down.
+
+The Lighthouse That Could Not See — Founders Valley
+  A beacon tower shines behind a wall of fog and everyone blames the bulb.
+  observe: advanced | Inspect condensation, lens tilt and line-of-sight targets on nearby hills.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a rotating mirror or elevated low-power signal array.
+   deploy: completed | Guide a night barge through the markers without a collision.
+  World: Night boats return, docks animate and the Almanac signals its next region.
+  Joke: A pompous moth petitions to become an official navigation consultant.
+
+The Great Machine Sock Mystery — Founders Valley
+  The workshop's automatic sorter insists it is losing left socks to an alternate dimension.
+  observe: advanced | Check the sorting chute, loose conveyor and the actual count at each bin.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a color-sensing sorter with a reject chute for unknown items.
+   deploy: completed | Return sorted laundry to the workers and expose the missing belt flap.
+  World: Workers stop wearing mismatched socks; hidden object enters the workshop.
+  Joke: One sock earns a certificate of independent exploration.
+
+The Municipal Puddle — Founders Valley
+  A tiny puddle has been declared an inland sea by the village planning committee.
+  observe: advanced | Measure the slope and compare surface runoff on three stones.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Lay a shallow drainage path or water-diverting boardwalk.
+   deploy: completed | Open the path for travelers without draining the nearby frog pond.
+  World: The path becomes clear and the frog pond stays lively.
+  Joke: The mayor unveils an enormous MINOR NAVIGABLE WATERWAY sign.
+
+The Elevator That Retired — Sky Citadels
+  The cliff lift stops one platform short and publishes a retirement notice.
+  observe: advanced | Survey cable lengths and record the unloaded counterweight travel.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Rebalance the lift with counterweights and a safety-brake mechanism.
+   deploy: completed | Move the stranded astronomer and equipment to the upper terrace safely.
+  World: Visitors reach the observatory, and a floating page appears in its telescope.
+  Joke: The elevator requests a pension of three polished washers.
+
+A Weather Vane's Fifth Opinion — Sky Citadels
+  Four wind stations disagree about a gust that seems to come from below.
+  observe: advanced | Compare vane alignment across elevations and check the instrument zero.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a three-axis wind rig or deploy two independent anemometer rovers.
+   deploy: completed | Chart a safe glider corridor through the station archipelago.
+  World: A wind corridor becomes traversable and clouds reveal a hidden island.
+  Joke: A weather vane votes for the fifth direction: diagonally impressive.
+
+The Constellation That Misplaced North — Sky Citadels
+  The city's famous star compass points to the bakery instead of north.
+  observe: advanced | Study three landmarks and compare celestial bearings in the observatory.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Rebuild a stabilized gimbal mount with reference markers.
+   deploy: completed | Publish a corrected sky map and unlock the long-distance route.
+  World: The sky map redraws and expedition gliders receive corrected waypoint lamps.
+  Joke: The defective compass insists north is wherever pastries are.
+
+Rescue in the Hanging Orchard — Sky Citadels
+  An orchard basket drifts above a ravine with harvest drones stuck inside.
+  observe: advanced | Observe cable oscillations and map the drone approach windows.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a damped rescue trolley or stabilized lift platform.
+   deploy: completed | Return the basket to the orchard without injuring the nesting birds.
+  World: The orchard reopens, fruit carts move and another Almanac signal is recorded.
+  Joke: The drones demand hazard pay in apples.
+
+The Mayor of Clouds — Sky Citadels
+  A fluffy cloud has won an unofficial mayoral election and demands an official address.
+  observe: advanced | Measure the cloud's approximate drift in two time windows.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Design a lightweight weather station and floating sign anchor.
+   deploy: completed | Place the honorary sign where the cloud will be observed, not where it was.
+  World: An optional weather station and cloud-shaped emblem appear.
+  Joke: The cloud's campaign promises include more shade and fewer spreadsheets.
+
+The World's Most Diplomatic Kite — Sky Citadels
+  Two guilds claim the same kite; it is currently stuck between their islands.
+  observe: advanced | Inspect line tension from both anchor points.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a detachable bridle or neutral winch retrieval system.
+   deploy: completed | Return the kite to a shared festival mast instead of choosing a side.
+  World: A two-color kite joins the sky festival decorations.
+  Joke: The kite files a petition for joint custody of itself.
+
+The Clockwork Shift Change — Copperwild
+  Every clock in the factory agrees it is late; the shift workers disagree.
+  observe: advanced | Compare a pendulum period with two independently marked reference intervals.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a regulated escapement or digital reference oscillator.
+   deploy: completed | Synchronize the foundry bell and preserve safe shift changes.
+  World: The central clock tower ticks properly and the market shifts on time.
+  Joke: A clock declares Tuesday to be a rounding error.
+
+The Coffee-Powered Workshop — Copperwild
+  The city's espresso boiler has hijacked the steam plant in an emergency.
+  observe: advanced | Inspect pressure indicators and compare two legitimate steam loads in the game simulation.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a safe game-scale heat-exchanger loop and load-priority valve.
+   deploy: completed | Supply power to the morning machine line without stopping the café.
+  World: The café and workshop lights illuminate together.
+  Joke: Coffee orders are displayed in units of mechanical torque.
+
+The Conveyor That Ate Tuesdays — Copperwild
+  Conveyor parcels arrive yesterday or never; the sorting computer blames time travel.
+  observe: advanced | Inspect speed sensor pulses and loose drive-belt slip.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a closed-loop belt governor and jam detector.
+   deploy: completed | Route the archive packages through the restored depot.
+  World: Deliveries resume, the town clock gains missing pages and a secret route unlocks.
+  Joke: The machine's error log contains only the sentence IT WAS TUESDAY.
+
+A Bell for the Forgotten Foundry — Copperwild
+  An old foundry's warning bell rings too softly to be heard over the machinery.
+  observe: advanced | Map sound levels at three game-world listening stations.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a resonant striker, mechanical bell crank or visual alarm array.
+   deploy: completed | Run a safe evacuation drill without forcing exposure to loud audio.
+  World: The foundry safely reopens and workers acknowledge the new alert system.
+  Joke: The bell is labeled DO NOT RING WITHOUT REASONABLE DRAMA.
+
+The Printer With an Opinion — Copperwild
+  A label printer refuses to print anything except elaborate compliments about itself.
+  observe: advanced | Compare two bar-code test sheets and verify scanner tolerance.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a paper guide and align the printhead with a calibration jig.
+   deploy: completed | Ship correctly labeled crates to the station.
+  World: Crates gain legible labels and a secret printer dialogue option appears.
+  Joke: The printer's finest achievement is a label reading EXCEPTIONALLY HUMBLE PRINTER.
+
+The Department of Missing Nuts — Copperwild
+  The municipal department for missing bolts employs fourteen filing cabinets and no magnets.
+  observe: advanced | Investigate which ferrous parts were actually lost versus miscounted.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Design a safe magnetic retrieval cart and inventory tally.
+   deploy: completed | Return the missing fittings and publish a corrected inventory.
+  World: The department replaces its cabinets with a useful small workshop.
+  Joke: The final filing cabinet contains a single paperclip and a thank-you note.
+
+Echoes Have Addresses — Crystal Deep
+  Cave maps show a corridor that appears only after a very particular echo.
+  observe: advanced | Take time-of-flight observations from multiple safe fixed stations.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Arrange controlled acoustic reflectors to triangulate the hidden chamber.
+   deploy: completed | Open an illuminated survey path without disturbing fragile crystals.
+  World: The hidden archive of geological sketches opens.
+  Joke: A cave echo begins replying with polite meeting minutes.
+
+The Underground Train That Hated Hills — Crystal Deep
+  A mine trolley pulls beautifully downhill and refuses a tiny rise.
+  observe: advanced | Map incline, wheel mass and trailer load before selecting a solution.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a counterbalanced haulage trolley or improved low-speed drive.
+   deploy: completed | Deliver emergency lantern parts to the next tunnel station.
+  World: The subterranean rail resumes and safer lamps illuminate the tunnel.
+  Joke: The trolley has framed the phrase GOING DOWNHILL IS A PERSONALITY.
+
+The Sleepy Aquifer — Crystal Deep
+  The aquifer's water level changes every time the gauge's owner falls asleep.
+  observe: advanced | Compare float-gauge readings with a second independent sensor.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a slow-flow sampling rig or redundant level instrument.
+   deploy: completed | Set a conservative overflow marker for the village canal.
+  World: Canal markers gain correct levels and a seasonal field-guide exhibit.
+  Joke: The gauge is officially promoted from Maybe to Probably.
+
+The Shadow That Was a Mirror — Crystal Deep
+  Miners insist something moves in the cavern at night; the only witness is a lantern.
+  observe: advanced | Recreate the sightings and map mirrored sight lines without frightening wildlife.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a safe adjustable mirror and diffuse lamp inspection rig.
+   deploy: completed | Explain the phenomenon to the miners and install noninvasive lighting.
+  World: Miners reopen the passage and a hidden playful wall drawing is revealed.
+  Joke: The supposed monster is an unusually heroic silhouette of a tea kettle.
+
+The Drip Count Detective — Crystal Deep
+  An underground meter claims there were 400 raindrops in five seconds on a perfectly dry day.
+  observe: advanced | Watch a time window and distinguish real drips from rebound echoes.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a debounced drop counter with a reference reservoir.
+   deploy: completed | Post a more honest rainfall tally in the cave museum.
+  World: Museum displays an uncertainty range and a note about mistakes.
+  Joke: The old display is lovingly renamed Extremely Enthusiastic Rain.
+
+The Choir of Stalactites — Crystal Deep
+  The cave produces a melody when wind passes through hollow stone pipes.
+  observe: advanced | Record pitch changes from fixed safe listening spots.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Construct a harmless adjustable resonance demonstrator separate from natural formations.
+   deploy: completed | Play a three-note original public-domain-free musical motif for visitors.
+  World: A quiet educational sound gallery opens with a volume limiter.
+  Joke: The guide requests that no one attempt an encore from the ceiling.
+
+The Garden That Learned to Listen — Verdant Circuit
+  The greenhouse closes its shutters at noon because it thinks the sun is a storm.
+  observe: advanced | Log the light sensor and moisture sensor independently over simulated daylight.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Design a feedback controller with hysteresis and a manual override.
+   deploy: completed | Restore appropriate light to seedlings for a full simulated cycle.
+  World: Seedlings bloom and the garden opens a shaded route.
+  Joke: The greenhouse has written SUN SUSPICIOUS in its gardening diary.
+
+The Midnight Pollinator — Verdant Circuit
+  The night orchid blooms but its mechanical pollinator visits the wrong flowers.
+  observe: advanced | Observe the route and identify the temperature-triggered blooming window.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a low-light navigation robot that avoids real creatures.
+   deploy: completed | Complete a respectful pollination run without disturbing sleeping birds.
+  World: Night orchids bloom, attracting imaginary luminous insects in the game.
+  Joke: The mechanical bee refuses to work without a very small hat.
+
+The Trees Debate Everything — Verdant Circuit
+  Two ancient talking trees disagree about which side of the grove needs irrigation.
+  observe: advanced | Record soil conditions across two slope faces with independent samples.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a water-sharing gravity channel or timed drip network.
+   deploy: completed | Water both sides fairly and invite the trees to inspect the measurements.
+  World: Both grove paths reopen and the trees stop interrupting birds.
+  Joke: The trees issue a joint statement: LEAVES WERE MISINTERPRETED.
+
+The Moss Archive — Verdant Circuit
+  Living moss patterns on a stone wall seem to encode an old maintenance schedule.
+  observe: advanced | Record pattern changes across light and humidity conditions.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a noninvasive time-lapse station that respects the habitat.
+   deploy: completed | Decode the maintenance route and preserve the moss wall intact.
+  World: The oldest Almanac maintenance map becomes available.
+  Joke: A moss sample is labeled SENIOR LIBRARIAN, NO QUESTIONS.
+
+Botany's Worst Puns — Verdant Circuit
+  A gardening automaton tells puns so bad the compost turns over itself.
+  observe: advanced | Observe the timing and frequency of pun events and their trigger sensor.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Rewire the automaton's visitor-trigger logic without silencing it entirely.
+   deploy: completed | Restore a polite optional joke button that visitors can press.
+  World: An optional PUNS ON/OFF setting appears in the greenhouse.
+  Joke: The automaton claims it is outstanding in its field.
+
+The Rubber Duck Watershed — Verdant Circuit
+  A festival duck has escaped the fountain and is mapping the irrigation channels.
+  observe: advanced | Trace a harmless floating marker through the wetland network.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Construct a simple flow diverter and biodegradable checkpoint flags.
+   deploy: completed | Return the duck to the festival pond without blocking wildlife.
+  World: Wetland water routing becomes legible on the player map.
+  Joke: A tiny life jacket reads CERTIFIED AMATEUR HYDROLOGIST.
+
+The Road That Runs Uphill — Ember Frontier
+  A gravity-sled caravan reaches the canyon and insists the up-ramp is a personal insult.
+  observe: advanced | Survey grade, cargo distribution and wheel slip on two short test ramps.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a low-geared traction hauler or a fixed anchor winch.
+   deploy: completed | Carry medicine and supplies up the route with the load intact.
+  World: The road gains regular caravan traffic and the desert trade route opens.
+  Joke: The sled's complaint form has one field: UP.
+
+The Sandstorm Symphony — Ember Frontier
+  The desert's warning towers all play different storm notes and cause confusion.
+  observe: advanced | Compare wind readings and sound/flash delay from safe shelter.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a shared low-power warning network with visual indicators.
+   deploy: completed | Guide travelers to sheltered stations before the simulated gust arrives.
+  World: Warning towers synchronize and travelers gather safely.
+  Joke: The old towers' notes form an accidental terrible love song.
+
+The Caravan of Unlikely Parts — Ember Frontier
+  A merchant arrives with a wheel, a telescope, six spoons and a surprisingly confident blueprint.
+  observe: advanced | Inspect each item's actual mechanical role and test compatibility.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build an improvised machine from a limited salvage inventory.
+   deploy: completed | Deliver a supply bundle to the border workshop.
+  World: The salvage fair begins and new original recipe blueprints appear.
+  Joke: One spoon is officially classified as structural optimism.
+
+The Almanac Engine — Ember Frontier
+  The famous book has predicted contradictory weather; the source is a failing calibration loom.
+  observe: advanced | Compare forecasts with independent sensors across all six regions.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Build a redundant calibration rig and an honest uncertainty display.
+   deploy: completed | Publish corrected predictions with ranges and preserve the original pages as history.
+  World: The world reacts: travel signs update, towns coordinate and players see uncertainty rather than prophecy.
+  Joke: The final page reads TOMORROW: PROBABLY TOMORROW, CONFIDENCE 99%.
+
+A Cactus Named Torque — Ember Frontier
+  A cactus has been fitted with a tiny brass gear and insists it is an engineer.
+  observe: advanced | Observe how the makeshift wind spinner affects its shadow and moisture.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Create a noninvasive shade vane nearby, leaving the cactus untouched.
+   deploy: completed | Protect a delicate dune flower during afternoon sun.
+  World: The flower blooms and the cactus receives an honorary guild pin.
+  Joke: Torque the cactus keeps asking for a promotion to senior prickly consultant.
+
+The World's Slowest Race — Ember Frontier
+  The racetrack manager announces the championship will be won by the last safe arrival.
+  observe: advanced | Inspect course hazards and understand the strange rules without exploiting timer bugs.
+  predict: advanced | Write your own prediction and a reason before testing.
+     test: advanced | Design a slow stable rover with speed regulation and good braking.
+   deploy: completed | Finish all three control stations safely without stopping the clock.
+  World: A ridiculous snail-shaped trophy appears on the podium.
+  Joke: The winning crowd cheers in slow motion for no technical reason.
+
+Seeded ambient event: Visitor's Bent Ruler | The ruler insists it feels taller.
+Completed: 36 | Preview reputation: 336
+NOTE: All events in this preview are synthetic test data. No game physics was run.

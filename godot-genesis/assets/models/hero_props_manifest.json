@@ -1,0 +1,67 @@
+{
+  "generator": "art_pipeline/generate_blender_assets.py (Blender 5.3.0)",
+  "runtime_dependencies": [],
+  "asset_license": "original WonderForge MIT design meshes",
+  "assets": [
+    {
+      "asset": "ribbon_bridge_creator",
+      "source": "Blender 5.3.0 procedural PBR asset (art/source/ribbon_bridge.blend)",
+      "preview_status": "gate-p1 Blender 5.3 PBR hero asset",
+      "quality": "creator_ultra",
+      "nodes": 22,
+      "triangles": 5440,
+      "bytes": 951220,
+      "sha256": "9288d02f4d5bc241e19a8bb96dd3efb5133582540a01300ee5cfb0ff1679f436"
+    },
+    {
+      "asset": "waterwheel_mill_creator",
+      "source": "Blender 5.3.0 procedural PBR asset (art/source/waterwheel_mill.blend)",
+      "preview_status": "gate-p1 Blender 5.3 PBR hero asset",
+      "quality": "creator_ultra",
+      "nodes": 17,
+      "triangles": 2360,
+      "bytes": 700044,
+      "sha256": "c98395c3af13cc29dbc306e8941ad0aa1767d99bf75f2a59a4f1f4ce3b1236ec"
+    },
+    {
+      "asset": "copperglass_foundry_creator",
+      "source": "Blender 5.3.0 procedural PBR asset (art/source/copperglass_foundry.blend)",
+      "preview_status": "gate-p1 Blender 5.3 PBR hero asset",
+      "quality": "creator_ultra",
+      "nodes": 20,
+      "triangles": 2256,
+      "bytes": 424940,
+      "sha256": "fce1fb38969665614f33fca0a843e1121beb84af2ecd88323c3884d269a32b5c"
+    },
+    {
+      "asset": "ribbon_bridge_explorer",
+      "source": "Blender 5.3.0 procedural PBR asset (art/source/ribbon_bridge.blend)",
+      "preview_status": "gate-p1 Blender 5.3 PBR hero asset",
+      "quality": "explorer",
+      "nodes": 22,
+      "triangles": 2024,
+      "bytes": 370228,
+      "sha256": "e61677d140d4a62bdab0880cab0e66ec8ece932f50ca8b2ec167e62ca37439e8"
+    },
+    {
+      "asset": "waterwheel_mill_explorer",
+      "source": "Blender 5.3.0 procedural PBR asset (art/source/waterwheel_mill.blend)",
+      "preview_status": "gate-p1 Blender 5.3 PBR hero asset",
+      "quality": "explorer",
+      "nodes": 17,
+      "triangles": 1240,
+      "bytes": 304196,
+      "sha256": "415a496e4fb44ef449a2568efb39d715ea07abb2d5758747a31a7954d1b8503b"
+    },
+    {
+      "asset": "copperglass_foundry_explorer",
+      "source": "Blender 5.3.0 procedural PBR asset (art/source/copperglass_foundry.blend)",
+      "preview_status": "gate-p1 Blender 5.3 PBR hero asset",
+      "quality": "explorer",
+      "nodes": 20,
+      "triangles": 1320,
+      "bytes": 211556,
+      "sha256": "346890666037496f8d06d5945f174228407383fd947ce3dcc1f09c3dbb1faf08"
+    }
+  ]
+}
