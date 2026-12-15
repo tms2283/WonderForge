@@ -1,6 +1,6 @@
 # Agent instructions — WonderForge
 
-Implement features against the **real system** described here, not a visually convincing placeholder. This is an open-source, offline-first maker interface intended for one **Raspberry Pi 4 Model B with 4 GB RAM**, shared sequentially by two brothers with **different Linux user accounts**.
+Implement features against the **real system** described here, not a visually convincing placeholder. This is an open-source, offline-first maker interface intended for one **Raspberry Pi 4 Model B with 4 GB RAM**, shared sequentially by two young inventors with **different Linux user accounts**.
 
 ## Absolute invariants
 

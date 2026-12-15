@@ -1,29 +1,44 @@
-# WonderForge: Genesis — Cross-platform 3D engineering adventure
+# WonderForge
 
-**Local coding agent handoff (2026-11-24):** [Execution checklist](docs/AGENT-HANDOFF-2026-11-24.md) · [Non-destructive preflight](tools/agent_preflight.py) · [Current Godot Genesis](godot-genesis/) · [Save recovery](godot-genesis/docs/SAVE-RECOVERY-v0.4.md) · [Assembly inspector](godot-genesis/docs/ASSEMBLY-SCAN-v0.4.md).
+**An offline-first engineering game and maker platform for young inventors: a Godot 4 3D adventure where you design machines and test them in physics, plus a Raspberry Pi "invention station" OS with a sandboxed local-AI mentor.**
 
-**Current active direction:** A real Godot 4.7.2 game, not a browser dashboard. The Raspberry Pi 4B (4 GB) is the *minimum* target; Windows/Linux gaming PCs use higher-quality assets and graphics tiers. The premium visual/physics/RPG production is **in progress**, not shipped.
+Two parts, one idea: learn engineering by forming a hypothesis, building, measuring and iterating, with no internet, no accounts, and no cloud AI.
 
-**[▶ Get the Windows/Linux playable alpha (GitHub Actions artifacts)](https://github.com/tms2283/WonderForge/actions/runs/45330259622)** — select `WonderForge-Genesis-Windows-x64` or `WonderForge-Genesis-Linux-x64` under **Artifacts**, download, extract, keep executable and accompanying `.pck` together, and launch. GitHub login may be needed to download artifacts. The Linux export passed a 30-frame headless executable smoke test; Windows graphical playtesting remains a manual acceptance gate.
+| | **WonderForge: Genesis** (the game) | **WonderForge OS** (the station) |
+|---|---|---|
+| What | 3D engineering adventure in Godot 4.7 | Installable Debian package for a shared Raspberry Pi 4 |
+| Highlights | Rover garage whose parts change real `VehicleBody3D` physics; six-gate proving course with telemetry; snap-solver + physics assembly; quests, NPCs, dialogue, audio; "Impossible Almanac" expansion | Per-user Linux accounts and portal, Maker Journal (hypothesis → test → conclusion), Physics Lab, offline Field Guide, Luanti worldmod, optional offline enforcement |
+| AI | Optional scripted / local ORBIT mentor | ORBIT on a **local** Ollama model, bounded to 2 read-only tools, no shell/network/filesystem access, and it falls back to a scripted mentor |
+| Targets | Raspberry Pi 4B (minimum) up to Windows/Linux gaming PCs via quality tiers | Raspberry Pi OS (ARM64) |
+| Source | [`godot-genesis/`](godot-genesis/) | repository root (`server.py`, `os/`, `installer/`, `image/`) |
 
-**[Open the Godot source](godot-genesis/)** · **[Agent production spec](godot-genesis/WONDERFORGE-ULTIMATE-AGENT-SPEC.md)** · **[Agent implementation handoff](godot-genesis/docs/LOCAL-AGENT-HANDOFF-v0.3.md)** · **[What is implemented and still missing](godot-genesis/docs/IMPLEMENTATION-STATUS-v0.3.md)** · **[Actual release evidence](godot-genesis/docs/RELEASE-EVIDENCE-v0.3.md)**
+<p>
+  <img src="engineering-previews/01-Real-Team-Forge-Linux-Mode.png" width="49%" alt="WonderForge OS portal" />
+  <img src="engineering-previews/v07/ORBIT-desktop-local-ai.png" width="49%" alt="ORBIT local-AI mentor" />
+</p>
 
-### v0.3 actual playable features
+### Engineering notes
 
-- Founders' Valley 3D exploration with a roaming third-person character and controller bindings
-- Modular rover **garage** (frame, motor, tires, suspension, gearing, battery) whose selected specifications affect Godot vehicle parameters
-- Sequential six-gate proving course with recorded time/speed/energy, hypothesize-then-test journal, repeatable results and data saved across sessions
-- Local placement of collidable build parts with rotation and undo/redo; advanced dynamic Besiege-like joint assembly is **not yet** implemented
-- Original workshop and observatory glTF geometry at Explorer/Creator detail tiers, an animated preview character, context prompts and optional offline scripted/local-hosted ORBIT
-- Developer checks, native Godot scene import and runtime contract tests; Windows/Linux x64 standalone exports through CI
+- **Real systems, not mock-ups.** Garage selections are validated by a typed blueprint and drive actual Godot vehicle parameters (mass, torque, steering, energy). Experiment results are labelled as game-model observations, not real-world physics claims.
+- **One save schema across quality tiers.** Explorer, Creator and Ultra change rendering budgets only, never gameplay values. Saves are sanitized, versioned and recoverable.
+- **Procedural, original art pipeline.** Blender and Python generators produce glTF models and PBR texture sets with SHA-256 manifests and explicit triangle budgets per tier.
+- **Safety by construction for the AI mentor.** Model output is treated as untrusted data. The planner has a hard turn/tool/context budget, and any journal entry it proposes needs explicit human approval.
+- **CI:** Godot headless import, a 30-frame runtime smoke test and contract tests on GitHub-hosted Linux, plus Windows/Linux x64 exports as build artifacts.
 
-The legacy Raspberry Pi OS/browser integration remains below for reference; it is **not** the primary game experience.
+**Status:** playable alpha. The premium visual, physics and RPG layers are in active development. See [implementation status](godot-genesis/docs/IMPLEMENTATION-STATUS-v0.3.md) and the [v0.5 integration QA report](godot-genesis/docs/QA-REPORT-INTEGRATION-v0.5.md).
+
+```bash
+# Godot game (Godot 4.7.2)
+cd godot-genesis
+python3 -m unittest discover -s tests -v
+godot --path .                       # run, or: godot --path . -- --quality=explorer|creator|ultra
+```
 
 ---
 
 # WonderForge OS 2027 · Engineering Edition 0.7
 
-**An installable, offline-first invention station for one shared Raspberry Pi 4 Model B (4 GB RAM).** Built for two home-educated brothers, age 11 and 13, with individual Linux logins and a consciously shared project space. This edition moves beyond a browser-only demonstration to include an actual per-user portal service, filesystem permissions, an app-launch backend, account provisioning, a native Debian package, an original playable-content Luanti worldmod, and optional UID-based offline enforcement.
+**An installable, offline-first invention station for one shared Raspberry Pi 4 Model B (4 GB RAM).** Built for siblings who share one computer: individual Linux logins and a deliberately shared project space. This edition moves beyond a browser-only demonstration to include an actual per-user portal service, filesystem permissions, an app-launch backend, account provisioning, a native Debian package, an original playable-content Luanti worldmod, and optional UID-based offline enforcement.
 
 
 ## v0.7: ORBIT runs an optional LOCAL language model (23 November 2026)
@@ -76,7 +91,7 @@ sudo passwd nova
 sudo bash installer/install-apps.sh --apply
 ```
 
-Then disable automatic desktop login in `sudo raspi-config` so the brothers select the real Linux account at the login screen. Reboot, log in to `atlas` or `nova`, and launch WonderForge from Applications (or let the optional per-user autostart run). **Do not run `--apply` from this ChatGPT container**; it intentionally refuses non-Pi hardware. Read the complete [Pi deployment guide](docs/PI4-INSTALLATION.md) before installation.
+Then disable automatic desktop login in `sudo raspi-config` so each young inventor selects their own Linux account at the login screen. Reboot, log in to `atlas` or `nova`, and launch WonderForge from Applications (or let the optional per-user autostart run). **Do not run `--apply` from this ChatGPT container**; it intentionally refuses non-Pi hardware. Read the complete [Pi deployment guide](docs/PI4-INSTALLATION.md) before installation.
 
 **Option B — Debian package, to install the app payload without creating accounts automatically:**
 
